@@ -1,10 +1,10 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Coronary Products and Accessories</title><link rel="canonical" href="__CANONICAL__"><meta property="og:url" content="__CANONICAL__"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827"><meta name="application-name" content="Coronary Products and Accessories"><meta name="description" content="Coronary Products and Accessories: side-by-side comparison of coronary devices with sourced specs and FDA recalls.">
 <link rel="preload" href="data/core.json?v=__VER__" as="fetch" crossorigin>
 <style>
 :root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#9aa3b2;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db;
  --gh-bg:#111827;--gh-bg2:#0b1220;--gh-line:#1f2937;--gh-ink:#fff;--gh-mut:#9aa3b2;--gh-acc:#2563eb;--gh-h:56px}
-*{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;background:var(--bg);color:var(--ink)}
 /* Zone A: sticky top bar (desktop only). Never overflow:hidden — search and Guides dropdowns must be able to escape. */
 .gh-top{position:static;z-index:60;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:8px 18px;background:var(--gh-bg);color:var(--gh-ink);min-height:var(--gh-h);overflow:visible}
 @media(min-width:721px){.gh-top{position:sticky;top:0;flex-wrap:nowrap}}
@@ -13,7 +13,7 @@
 .gh-meta,.pass{font-size:11px;color:var(--gh-mut);white-space:nowrap}
 .gh-search{flex:1 1 280px;max-width:520px;margin:0 auto 0 8px;position:relative}.gh-search input{width:100%}
 .gh-guides,#gd{position:relative;margin-left:auto;flex:0 0 auto}
-.gh-guides summary,#gd summary{list-style:none;cursor:pointer;border-radius:8px;padding:7px 12px;background:var(--gh-line);color:#cbd5e1;white-space:nowrap}
+.gh-guides summary,#gd summary{font-size:13px;list-style:none;cursor:pointer;border-radius:8px;padding:7px 12px;background:var(--gh-line);color:#cbd5e1;white-space:nowrap}
 .gh-guides summary::-webkit-details-marker,#gd summary::-webkit-details-marker{display:none}
 .gh-guides[open] summary,#gd[open] summary{background:var(--gh-acc);color:#fff}
 .gh-guides ul,#gd ul{position:absolute;right:0;left:auto;top:calc(100% + 6px);z-index:70;width:max-content;min-width:240px;max-width:min(340px,calc(100vw - 16px));margin:0;padding:6px;list-style:none;background:var(--gh-bg);border:1px solid #374151;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.4);overflow:auto;max-height:min(70vh,480px)}
@@ -47,7 +47,7 @@ select,input,button{font:inherit;padding:8px 10px;border:1px solid var(--line);b
 .bar{display:flex;flex-wrap:wrap;gap:10px;padding:12px 18px;align-items:flex-start}
 .pk{position:relative;flex:1 1 200px;max-width:280px}.pk input{width:100%}.pk .list{position:absolute;z-index:5;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:8px;max-height:280px;overflow:auto;display:none;box-shadow:0 6px 20px #0002}
 .pk .list div{padding:7px 10px;cursor:pointer}.pk .list div:hover{background:#eef2ff}.pk .list .dis{color:#aaa;cursor:not-allowed;background:#f6f6f6}.pk .list small{color:var(--mut)}.pk .x{position:absolute;right:6px;top:6px;border:0;background:none;cursor:pointer;color:var(--mut)}
-main{padding:0 18px 40px}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;table-layout:fixed}
+footer{padding:16px;text-align:center;color:#667;font-size:12px}main{padding:0 18px 40px}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;table-layout:fixed}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;word-wrap:break-word}th.a{width:22%;color:#475569;font-weight:600}
 tbody.sec tr:nth-child(even) td,tbody.sec tr:nth-child(even) th{background:#fafbfd}tr.d td{background:var(--diff)!important}
 tr.sh th{background:#e8edf5;cursor:pointer;font-size:13px}tr.sh th:before{content:'▾ '}tbody.col tr:not(.sh){display:none}tbody.col tr.sh th:before{content:'▸ '}
@@ -82,11 +82,11 @@ __GUIDES__
 <label class="tg"><input type="checkbox" id="diff"> Differences only</label></div>
 </div>
 </header>
-<div id="fd" hidden><div class="fdb"><button id="fdx" aria-label="Close">✕</button><h3 id="fdt"></h3><div id="fdb"></div></div></div><main id="m"><div class="empty">Loading…</div></main>
+<div id="fd" hidden><div class="fdb"><button id="fdx" aria-label="Close">✕</button><h3 id="fdt"></h3><div id="fdb"></div></div></div><main id="m"><div class="empty">Loading…</div></main><footer><div id="ft"></div></footer>
 <script>
 const $=s=>document.querySelector(s);let D,RC=null,sel=[null,null,null,null],mf=["","","",""],collapsed={};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-fetch('data/core.json?v=__VER__').then(r=>r.json()).then(d=>{D=d;document.querySelector('.pass').textContent='Preview · pass '+d.pass+' · built '+d.built;
+fetch('data/core.json?v=__VER__').then(r=>r.json()).then(d=>{D=d;document.querySelector('.pass').textContent='Preview · pass '+d.pass+' · built '+d.built;document.getElementById('ft').innerHTML='Dataset pass '+esc(d.pass)+' · built '+esc(d.built)+'<br>Values verified from FDA (GUDID/PMA/510(k)) and OEM IFU or spec-sheet sources. A blank (—) means not verified, not absent. The blue ⓘ = recorded source (document, page, link).';
  const cats=Object.keys(d.sect);$('#cat').innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join('');
  const h=new URLSearchParams(location.hash.slice(1));if(h.get('c')&&cats.includes(h.get('c')))$('#cat').value=h.get('c');
  fetch('data/recalls.json?v=__VER__').then(r=>r.json()).then(x=>{RC=x}).catch(()=>{RC={}}).finally(()=>setCat(h.get('m')!=null?h.get('m').split('~'):null))});
