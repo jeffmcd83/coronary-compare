@@ -1,10 +1,10 @@
 # HANDOFF — Coronary Products and Accessories guide
-Live: https://jeffmcd83.github.io/coronary-compare/  ·  Written 2026-10-14
+Live: https://coronary.cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
 
 ## How it's built
 - **Source data:** this repo (`/workspace/coronary-specs`): verified CSVs, `sources/`, `FILL_LOG.md`, `SOURCES.md`, `STANDING_DECISIONS.md`, `provenance.json`.
 - **Build:** `python3 build_master.py && python3 app/build.py` writes the preview build to `site/preview/` (index.html, data/, sw.js, manifest.webmanifest).
-- **Hosting:** GitHub Pages from branch `gh-pages`, which is a `git subtree split` of the `site/` folder on `master`. Root = live, `/preview/` = preview.
+- **Hosting:** Cloudflare at https://coronary.cardiocrossreference.com (custom domain). The built site lives in `site/` on `master` and is published by `git subtree split --prefix site` to `gh-pages` (root = live, `/preview/` = preview). Cross-guide links always use the cardiocrossreference.com URLs in `/workspace/guides.json` — never github.io. GitHub Pages at jeffmcd83.github.io/coronary-compare/ is the old host. This repo has no `main` branch (default is `master`).
 - **Offline:** `site/sw.js` (cache `cor-live-…`, network-first with cache fallback) + `site/manifest.webmanifest`.
 
 ## Data rules
@@ -22,7 +22,7 @@ See ROLLBACK.md. Tag `stable` = last known-good live state (2026-10-14).
 Off-box backup of working files (CSVs, scripts, logs, STANDING_DECISIONS, PDF manifest): private repo `jeffmcd83/device-guides-backup`, refreshed by `bash /workspace/backup_guides.sh`.
 
 ## If the bot is gone
-The site keeps serving as-is from GitHub Pages. To maintain: clone this repo, restore working files from the backup repo into `/workspace/`, run the build + gate commands above (needs Python 3, openpyxl, playwright + Chrome).
+The site keeps serving as-is from Cloudflare (and, until that project is connected, from GitHub Pages). To maintain: clone this repo, restore working files from the backup repo into `/workspace/`, run the build + gate commands above (needs Python 3, openpyxl, playwright + Chrome).
 
 ## Weekly recall / new-model refresh (Wednesdays ~9:00 AM ET)
 - Recalls: `python3 recalls.py live sources/passNN/raw/recall_pool.json.gz` (pass-40 rules); optional historical sweep: run `recalls.py match` on a device/enforcement pool (see sources/pass43). Regenerate coronary-recalls-by-supplier.csv from coronary-recalls.csv.

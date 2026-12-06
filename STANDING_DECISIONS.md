@@ -4,6 +4,7 @@
 4. Conflicts are logged in FILL_LOG, never overwritten. 5. Each pass backs up masters as *.pre-passNN.csv.
 6. Reprocessed devices = own rows, only with a found 510(k) number. 7. No embolic protection. 8. Publish to /preview/ first.
 
+- 2026-12-06: Live URL is https://coronary.cardiocrossreference.com (preview: https://coronary.cardiocrossreference.com/preview/). Cross-guide links, canonical, og:url, and PWA start_url/scope use the cardiocrossreference.com domains in /workspace/guides.json — never github.io. Root data stays v1.27 (pass 44); pass 60 remains /preview/ only until Jeff approves a release.
 - 2026-10-12: v1.0 (pass06 build) published to ROOT https://jeffmcd83.github.io/coronary-compare/ with Jeff's approval; /preview/ retained. Future passes publish to /preview/ first (publish.sh) unless Jeff says otherwise; promoting to root uses release.sh <tag> only with Jeff's explicit approval.
 - 2026-10-12: v1.0.1 (duplicate-picker fix) released to root with Jeff's approval.
 - 2026-10-12: v1.1 (Desktop view, preview-pass07 build) released to root with Jeff's approval.
