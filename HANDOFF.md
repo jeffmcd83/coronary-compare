@@ -1,10 +1,10 @@
 # HANDOFF — Coronary Products and Accessories guide
-Live: https://coronary.cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
+Live: https://ci.cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
 
 ## How it's built
 - **Source data:** this repo (`/workspace/coronary-specs`): verified CSVs, `sources/`, `FILL_LOG.md`, `SOURCES.md`, `STANDING_DECISIONS.md`, `provenance.json`.
 - **Build:** `python3 build_master.py && python3 app/build.py` writes the preview build to `site/preview/` (index.html, data/, sw.js, manifest.webmanifest).
-- **Hosting:** Cloudflare at https://coronary.cardiocrossreference.com (custom domain). The built site lives in `site/` on `master` and is published by `git subtree split --prefix site` to `gh-pages` (root = live, `/preview/` = preview). Cross-guide links always use the cardiocrossreference.com URLs in `/workspace/guides.json` — never github.io. GitHub Pages at jeffmcd83.github.io/coronary-compare/ is the old host. This repo has no `main` branch (default is `master`).
+- **Hosting:** Cloudflare at https://ci.cardiocrossreference.com (custom domain). The built site lives in `site/` on `master` and is published by `git subtree split --prefix site` to `gh-pages` (root = live, `/preview/` = preview). Cross-guide links always use the cardiocrossreference.com URLs in `/workspace/guides.json` — never github.io. GitHub Pages at jeffmcd83.github.io/coronary-compare/ is the old host. This repo has no `main` branch (default is `master`).
 - **Offline:** `site/sw.js` (cache `cor-live-…`, network-first with cache fallback) + `site/manifest.webmanifest`.
 
 ## Data rules
