@@ -11,8 +11,8 @@ with sync_playwright() as p:
     pg.screenshot(path=A+f'{T}-reproc-shown-{n}.png')
     pg.locator('.vend .x:visible').first.click();pg.wait_for_timeout(500);r3=lab();pg.check('#diff');pg.wait_for_timeout(300);r4=lab();pg.uncheck('#diff')
     pg.goto(U+'#c=DES');pg.reload();pg.wait_for_timeout(2000)
-    for v in ['cmp','stk','dsk']:
-      pg.select_option('#vw',v);pg.wait_for_timeout(300)
+    for v in ['compact','stacked','table']:
+      pg.select_option('#view',v);pg.wait_for_timeout(300)
       pg.click('.vend .x[data-i="1"]');pg.wait_for_timeout(400)
       cols=pg.locator('thead th').count();slots=pg.locator('thead th.slot').count();pg.screenshot(path=A+f'{T}-slot-removed-{v}-{n}.png')
       for i in range(pg.locator('.vend .x').count()): pg.locator(f'.vend .x[data-i="{i}"]').dispatch_event('click');pg.wait_for_timeout(150)

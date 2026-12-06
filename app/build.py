@@ -42,7 +42,7 @@ def guides_html(path='/workspace/guides.json',cur='coronary'):
             c=' class="cur"' if g['id']==cur else ''
             li.append(f'<li{c}><a href="{H.escape(g["url"])}"'+(' aria-current="page"' if c else '')+f'>{t}</a></li>')
         else: li.append(f'<li class="soon" aria-disabled="true">{t}<small>coming soon</small></li>')
-    return '<details id="gd"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list">'+''.join(li)+'</ul></details>'
+    return '<details id="gd" class="gh-guides"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list">'+''.join(li)+'</ul></details>'
 SELF_URL='https://ci.cardiocrossreference.com'
 PREVIEW_URL=SELF_URL+'/preview/'
 open(OUT+'/index.html','w').write(tpl.replace('__VER__',ver).replace('__BUILT__',core['built']).replace('__GUIDES__',guides_html()).replace('__CANONICAL__',PREVIEW_URL))

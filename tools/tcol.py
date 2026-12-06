@@ -12,10 +12,10 @@ with sync_playwright() as p:
       hd=pg.eval_on_selector_all('th.hp .vend','e=>e.map(x=>x.childNodes[0].textContent.trim()+"("+x.querySelector(".cnt").textContent.split(" ")[0]+")")')
       if n=='desk':print(c,'|',', '.join(hd))
     pg.select_option('#cat','DES');pg.wait_for_timeout(300)
-    for v in ['cmp','stk','dsk']:
-      pg.select_option('#vw',v);pg.wait_for_timeout(300);pg.screenshot(path=A+f'{T}-cols-{v}-{n}.png')
+    for v in ['compact','stacked','table']:
+      pg.select_option('#view',v);pg.wait_for_timeout(300);pg.screenshot(path=A+f'{T}-cols-{v}-{n}.png')
       pg.evaluate("document.querySelector('main').scrollLeft=9999");pg.wait_for_timeout(200);pg.screenshot(path=A+f'{T}-cols-scrolled-{v}-{n}.png');pg.evaluate("document.querySelector('main').scrollLeft=0")
-    pg.select_option('#vw','cmp');pg.select_option('#cat','Balloon');pg.wait_for_timeout(300);pg.screenshot(path=A+f'{T}-balloon-teleflex-note-{n}.png')
+    pg.select_option('#view','compact');pg.select_option('#cat','Balloon');pg.wait_for_timeout(300);pg.screenshot(path=A+f'{T}-balloon-teleflex-note-{n}.png')
     pg.fill('#gq','biofreedom');pg.wait_for_timeout(400);pg.locator('#gl [data-k]').first.dispatch_event('mousedown');pg.wait_for_timeout(500)
     print(n,'search->',pg.input_value('#cat'),[x for x in pg.eval_on_selector_all('.pk input','e=>e.map(x=>x.value)')])
     pg.locator('.fam').first.click();pg.wait_for_timeout(300);print(n,'family',pg.is_visible('#fd'));pg.keyboard.press('Escape')
