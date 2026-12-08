@@ -1,0 +1,6 @@
+http://127.0.0.1:40381/ 1300px rows=24 sw=True errors=0
+http://127.0.0.1:40381/ 390px rows=24 sw=True errors=0
+http://127.0.0.1:40381/preview/ 1300px rows=24 sw=True errors=0
+http://127.0.0.1:40381/preview/ 390px rows=24 sw=True errors=0
+GATE PASSED
+exit 0

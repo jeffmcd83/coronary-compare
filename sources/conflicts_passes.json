@@ -168,7 +168,7 @@
   "value": "110-004; 114-009; 117-016; 120-009",
   "source": "GUDID (openFDA UDI, pulled 2026-10-17) \u2014 8 DIs In Commercial Distribution across catalogs 110-004, 114-009, 117-016, 120-009; other catalogs (110-001/-002/-003, 117-205, 120-008) Not in Commercial Distribution since 2019-02-06 / 2023-09-11 (sources/pass29/docs/udi_elca_openfda_20261017.json); https://api.fda.gov/device/udi.json?search=brand_name:ELCA",
   "existing": "110-001; 110-002; 110-003; 110-004; 114-009; 117-016; 117-205; 120-008; 120-009",
-  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 27 device identifiers, brand \"ELCA\u2122\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22ELCA%E2%84%A2%22",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 27 device identifiers, brand \"ELCA\u2122\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22ELCA%22",
   "resolution": "Jeff-approved override"
  },
  {
@@ -178,7 +178,7 @@
   "value": "8",
   "source": "GUDID (openFDA UDI, pulled 2026-10-17) \u2014 8 DIs In Commercial Distribution across catalogs 110-004, 114-009, 117-016, 120-009; other catalogs (110-001/-002/-003, 117-205, 120-008) Not in Commercial Distribution since 2019-02-06 / 2023-09-11 (sources/pass29/docs/udi_elca_openfda_20261017.json); https://api.fda.gov/device/udi.json?search=brand_name:ELCA",
   "existing": "27",
-  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 27 device identifiers, brand \"ELCA\u2122\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22ELCA%E2%84%A2%22",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 27 device identifiers, brand \"ELCA\u2122\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22ELCA%22",
   "resolution": "Jeff-approved override"
  },
  {

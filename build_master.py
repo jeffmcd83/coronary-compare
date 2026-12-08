@@ -48,7 +48,8 @@ for fam,(fn,brx,inc,exc) in F.items():
             if m and float(m.group(1))<6: S['_ddia'].append(float(m.group(1)));S['_dlen'].append(float(m.group(2)))
     if not R: subs=set()
     man=comp.most_common(1)[0][0] if comp else ''
-    q='https://api.fda.gov/device/udi.json?search='+urllib.parse.quote(f'brand_name:"{R[0]["brand_name"]}"') if R else ''
+    _bw=re.sub(r'[\u2122\u00ae\u00a9]',' ',R[0]["brand_name"]).split() if R else []  # pass61: openFDA rejects TM/R/C symbols in search -> strip them; symbol mid-name (e.g. SYNERGY\u2122 XD) -> AND the words
+    q=('https://api.fda.gov/device/udi.json?search='+('brand_name:('+'+AND+'.join(urllib.parse.quote(x) for x in _bw)+')' if re.search(r'[\u2122\u00ae\u00a9]\s*\S',R[0]["brand_name"]) else urllib.parse.quote('brand_name:"'+' '.join(_bw)+'"'))) if R else ''
     gsrc=f'GUDID (FDA AccessGUDID via openFDA UDI) — {len(R)} device identifiers, brand "{R[0]["brand_name"] if R else ""}"; record-level device_sizes; {q}'
     if R and R[0].get('_source'):  # pass13: records pulled from AccessGUDID v3 API (not yet in openFDA UDI)
         gsrc=f'GUDID (AccessGUDID v3 device lookup API; not yet in openFDA UDI) — {len(R)} device identifiers, brand "{R[0]["brand_name"]}"; record-level device_sizes; https://accessgudid.nlm.nih.gov/devices/search?query='+urllib.parse.quote_plus('"'+R[0]['brand_name']+'"')

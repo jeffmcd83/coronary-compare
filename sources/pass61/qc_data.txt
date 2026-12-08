@@ -1,0 +1,68 @@
+cells w/o provenance 10
+   BioFreedom manufacturer Biosensors International
+   INDIGO CAT RX manufacturer Penumbra
+   Innovative Health Reprocessed Eagle Eye Platinum RX manufacturer Innovative Health
+   Innovative Health Reprocessed Eagle Eye Platinum ST RX manufacturer Innovative Health
+   Ringer Perfusion Balloon Catheter manufacturer TELEFLEX INCORPORATED
+   Chocolate XD PTCA Balloon Catheter manufacturer TRIREME MEDICAL, LLC
+   Pantera Pro manufacturer Biotronik AG
+   NHanceIT manufacturer IMDS Operations B.V.
+   CrossFAST CFM60 manufacturer Vantis Vascular, Inc.
+   RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04 manufacturer RAYWATT, Inc.
+cells w/o URL in provenance 32
+   NC TREK RX balloon_type GUDID product code LOX (PTCA catheter)
+   NC TREK RX compliance Brand name prefix "NC" (manufacturer designation)
+   NC TREK NEO balloon_type GUDID product code LOX (PTCA catheter)
+   NC TREK NEO compliance Brand name prefix "NC" (manufacturer designation)
+   TREK RX balloon_type GUDID product code LOX (PTCA catheter)
+   MINI TREK balloon_type GUDID product code LOX (PTCA catheter)
+   NC Emerge balloon_type GUDID product code LOX (PTCA catheter)
+   NC Emerge compliance Brand name prefix "NC" (manufacturer designation)
+   Emerge balloon_type GUDID product code LOX (PTCA catheter)
+   NC Euphora balloon_type GUDID product code LOX (PTCA catheter)
+   NC Euphora compliance Brand name prefix "NC" (manufacturer designation)
+   Euphora balloon_type GUDID product code LOX (PTCA catheter)
+   NC Quantum Apex balloon_type GUDID product code LOX (PTCA catheter)
+   NC Quantum Apex compliance Brand name prefix "NC" (manufacturer designation)
+   Wolverine Cutting Balloon balloon_type Brand name / GUDID product code
+   ROTAPRO mechanism FDA product code / device classification name for MCX
+   Diamondback 360 Precision mechanism FDA product code / device classification name for MCX
+   ELCA Coronary Laser Atherectomy sheath_compat_fr Philips ELCA US IFUs P020691-A (25AUG21, OTW/RX) and P020690-A (18AUG21, 0.9 mm X-80) p.2 Tables 1.1–1.2 "Sheath Compati
+   ELCA Coronary Laser Atherectomy mechanism FDA product code / device classification name for LPC
+   Shockwave C2+ mechanism FDA product code / device classification name for QMG
+   Shockwave C2 Aero mechanism FDA product code / device classification name for QMG
+   Eagle Eye Platinum RX modality GUDID brand name / FDA product code ITX, OBJ
+   Eagle Eye Platinum ST RX modality GUDID brand name / FDA product code ITX, OBJ
+   Refinity ST modality GUDID brand name / FDA product code DQO, ITX, OBJ
+   OptiCross HD modality GUDID brand name / FDA product code ITX, OBJ
+   Dragonfly OpStar modality GUDID brand name / FDA product code DQO
+   OmniWire modality GUDID brand name / FDA product code DQX, DXO
+   PressureWire X modality GUDID brand name / FDA product code DQK, DQX, DRG, DSK, DXO
+   COMET II modality GUDID brand name / FDA product code DQX
+   Navvus II modality GUDID brand name / FDA product code OBI
+   NES Reprocessed Eagle Eye Platinum RX modality GUDID brand name / FDA product code OBJ, OWQ
+   Vein360 Reprocessed Eagle Eye Platinum RX modality GUDID brand name / FDA product code OWQ
+distinct URLs 272
+unit-suspect cells:
+  MM in _in field XIENCE Skypoint crossing_profile_in 0.0390 (3.0 × 18 mm)
+   Resolute Onyx max_expansion_mm 'Max stent ID 3.50 (2.00–2.50); 4.00 (2.75–3.00); 5.00 (3.50–4.00); 6.00 (4.50–5.'
+  MM in _in field NC TREK NEO crossing_profile_in 0.028 (2.00 mm); 0.036 (3.00 mm); 0.051 (5.00 mm); 0.050 (6.00 mm)
+  MM in _in field TREK RX crossing_profile_in 0.032 avg / 0.036 max folded balloon (3.00 mm, per TREK & MINI TREK table)
+  MM in _in field TREK RX tip_profile_in 0.017 tip entry (3.00 mm); tip crossing 0.021 avg / 0.023 max
+  MM in _in field MINI TREK crossing_profile_in 0.032 avg / 0.036 max folded balloon (3.00 mm, per TREK & MINI TREK table)
+  MM in _in field MINI TREK tip_profile_in 0.017 tip entry (3.00 mm); tip crossing 0.021 avg / 0.023 max
+  MM in _in field Emerge crossing_profile_in 0.026 (1.2 x 15 and 1.5 x 15 mm)
+  MM in _in field Euphora crossing_profile_in 0.027 (2.50 x 15 mm, distal shoulder deflated profile)
+   Turnpike inner_diameter_in 'Standard Turnpike (5642/5643): labeled shaft ID 1.26 Fr (0.42 mm); distal tip ID'
+  MM in _in field Turnpike inner_diameter_in Standard Turnpike (5642/5643): labeled shaft ID 1.26 Fr (0.42 mm); distal tip ID
+   Corsair Pro shaft_od_fr 'Nominal OD 0.93 mm'
+   Caravel tip_od_fr 'Distal OD 0.62 mm; proximal 0.85 mm (nominal)'
+  MM in _in field BioFreedom crossing_profile_in 0.044 (2.25 mm); 0.045 (2.50); 0.045 (2.75); 0.045 (3.00); 0.048 (3.50); 0.050 (
+   Innovative Health Reprocessed Eagle Eye Platinum RX sheath_compat_fr 'Min sheath I.D. 0.056 in'
+  MM in _in field Ringer Perfusion Balloon Catheter crossing_profile_in 0.052 (2.5 mm); 0.054 (3.0); 0.056 (3.5); 0.058 (4.0); 0.060 (4.5)
+  MM in _in field Chocolate XD PTCA Balloon Catheter crossing_profile_in 0.039 (2.0 mm); 0.040 (2.5); 0.042 (3.0); 0.043 (3.5)
+identical value+source across rows (sibling-copy suspects):
+   DES fda_submission 'P150003' -> ['SYNERGY XD', 'SYNERGY MEGATRON'] | src: FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scr
+   DES fda_submission 'P160043' -> ['Onyx Frontier', 'Resolute Onyx'] | src: FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scr
+   Atherectomy & IVL fda_submission 'P200039' -> ['Shockwave C2+', 'Shockwave C2 Aero', 'Shockwave C2 Aero Fly'] | src: FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scr
+   Imaging & physiology fda_submission 'K143701' -> ['Eagle Eye Platinum RX', 'Eagle Eye Platinum ST RX'] | src: FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scr

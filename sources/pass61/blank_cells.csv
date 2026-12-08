@@ -1,0 +1,103 @@
+category,model,attribute,applicability_note
+DES,XIENCE Sierra,strut_thickness_um,
+DES,XIENCE Sierra,crossing_profile_in,
+DES,SYNERGY XD,crossing_profile_in,
+DES,Onyx Frontier,crossing_profile_in,
+DES,Resolute Onyx,crossing_profile_in,
+DES,Orsiro Mission,crossing_profile_in,
+BMS,Integrity,strut_thickness_um,
+BMS,Integrity,crossing_profile_in,
+BMS,REBEL,crossing_profile_in,
+Balloon,NC TREK RX,nominal_pressure_atm,
+Balloon,NC TREK RX,crossing_profile_in,
+Balloon,NC TREK RX,tip_profile_in,
+Balloon,NC Euphora,crossing_profile_in,
+Balloon,NC Quantum Apex,crossing_profile_in,
+Balloon,NC Quantum Apex,tip_profile_in,
+Balloon,AngioSculpt Evo RX,crossing_profile_in,
+Guide catheter,Launcher,inner_diameter_mm,
+Guide catheter,Vista Brite Tip,inner_diameter_mm,
+Guidewire,SION blue PLUS,tip_load_gf,
+Guidewire,Cougar,tip_load_gf,
+Atherectomy & IVL,ROTAPRO,sheath_compat_fr,likely N/A (delivered through guide; guide_compat filled)
+Atherectomy & IVL,ROTAPRO,nominal_pressure_atm,likely N/A (no balloon)
+Atherectomy & IVL,ROTAPRO,rbp_atm,likely N/A (no balloon)
+Atherectomy & IVL,Diamondback 360 Precision,french_sizes,
+Atherectomy & IVL,Diamondback 360 Precision,nominal_pressure_atm,likely N/A (no balloon)
+Atherectomy & IVL,Diamondback 360 Precision,rbp_atm,likely N/A (no balloon)
+Atherectomy & IVL,Diamondback 360 Precision,tip_profile_in,
+Atherectomy & IVL,ELCA Coronary Laser Atherectomy,burr_sizes_mm,likely N/A (no burr/crown)
+Atherectomy & IVL,ELCA Coronary Laser Atherectomy,french_sizes,
+Atherectomy & IVL,ELCA Coronary Laser Atherectomy,nominal_pressure_atm,likely N/A (no balloon)
+Atherectomy & IVL,ELCA Coronary Laser Atherectomy,rbp_atm,likely N/A (no balloon)
+Atherectomy & IVL,Shockwave C2+,burr_sizes_mm,likely N/A (no burr/crown)
+Atherectomy & IVL,Shockwave C2+,french_sizes,possibly N/A (crossing profile given in inches)
+Atherectomy & IVL,Shockwave C2+,sheath_compat_fr,likely N/A (delivered through guide; guide_compat filled)
+Atherectomy & IVL,Shockwave C2+,tip_profile_in,
+Atherectomy & IVL,Shockwave C2 Aero,burr_sizes_mm,likely N/A (no burr/crown)
+Atherectomy & IVL,Shockwave C2 Aero,french_sizes,possibly N/A (crossing profile given in inches)
+Atherectomy & IVL,Shockwave C2 Aero,sheath_compat_fr,likely N/A (delivered through guide; guide_compat filled)
+Atherectomy & IVL,Shockwave C2 Aero Fly,burr_sizes_mm,likely N/A (no burr/crown)
+Atherectomy & IVL,Shockwave C2 Aero Fly,french_sizes,possibly N/A (crossing profile given in inches)
+Atherectomy & IVL,Shockwave C2 Aero Fly,sheath_compat_fr,likely N/A (delivered through guide; guide_compat filled)
+Imaging & physiology,Eagle Eye Platinum RX,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,Eagle Eye Platinum RX,pullback_speed,possibly N/A (solid-state IVUS; pullback is via separate device)
+Imaging & physiology,Eagle Eye Platinum RX,physiology_indices,likely N/A (IVUS imaging catheter)
+Imaging & physiology,Eagle Eye Platinum ST RX,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,Eagle Eye Platinum ST RX,pullback_speed,possibly N/A (solid-state IVUS; pullback is via separate device)
+Imaging & physiology,Eagle Eye Platinum ST RX,physiology_indices,likely N/A (IVUS imaging catheter)
+Imaging & physiology,Refinity ST,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,Refinity ST,physiology_indices,likely N/A (IVUS imaging catheter)
+Imaging & physiology,OptiCross HD,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,OptiCross HD,physiology_indices,likely N/A (IVUS imaging catheter)
+Imaging & physiology,Dragonfly OpStar,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,Dragonfly OpStar,frequency_mhz,"likely N/A (OCT uses light, not ultrasound)"
+Imaging & physiology,Dragonfly OpStar,pullback_speed,
+Imaging & physiology,OmniWire,french_sizes,likely N/A (device is the wire)
+Imaging & physiology,OmniWire,sheath_compat_fr,likely N/A (device is the wire)
+Imaging & physiology,OmniWire,guidewire_compat_in,likely N/A (device is the wire)
+Imaging & physiology,OmniWire,frequency_mhz,likely N/A (pressure wire/microcatheter)
+Imaging & physiology,OmniWire,pullback_speed,likely N/A (pressure wire/microcatheter)
+Imaging & physiology,PressureWire X,french_sizes,likely N/A (device is the wire)
+Imaging & physiology,PressureWire X,sheath_compat_fr,likely N/A (device is the wire)
+Imaging & physiology,PressureWire X,guidewire_compat_in,likely N/A (device is the wire)
+Imaging & physiology,PressureWire X,frequency_mhz,likely N/A (pressure wire/microcatheter)
+Imaging & physiology,PressureWire X,pullback_speed,likely N/A (pressure wire/microcatheter)
+Imaging & physiology,COMET II,french_sizes,likely N/A (device is the wire)
+Imaging & physiology,COMET II,sheath_compat_fr,likely N/A (device is the wire)
+Imaging & physiology,COMET II,guidewire_compat_in,likely N/A (device is the wire)
+Imaging & physiology,COMET II,frequency_mhz,likely N/A (pressure wire/microcatheter)
+Imaging & physiology,COMET II,pullback_speed,likely N/A (pressure wire/microcatheter)
+Imaging & physiology,Navvus II,frequency_mhz,likely N/A (pressure wire/microcatheter)
+Imaging & physiology,Navvus II,pullback_speed,likely N/A (pressure wire/microcatheter)
+Thrombectomy,AngioJet Spiroflex,inner_diameter_mm,
+Thrombectomy,AngioJet Spiroflex,aspiration_lumen_in,"possibly N/A (rheolytic, not manual aspiration)"
+Imaging & physiology,NES Reprocessed Eagle Eye Platinum RX,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,NES Reprocessed Eagle Eye Platinum RX,pullback_speed,possibly N/A (solid-state IVUS; pullback is via separate device)
+Imaging & physiology,NES Reprocessed Eagle Eye Platinum RX,physiology_indices,likely N/A (IVUS imaging catheter)
+Imaging & physiology,Vein360 Reprocessed Eagle Eye Platinum RX,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,Vein360 Reprocessed Eagle Eye Platinum RX,pullback_speed,possibly N/A (solid-state IVUS; pullback is via separate device)
+Imaging & physiology,Vein360 Reprocessed Eagle Eye Platinum RX,physiology_indices,likely N/A (IVUS imaging catheter)
+DES,BioFreedom,max_expansion_mm,
+Imaging & physiology,Innovative Health Reprocessed Eagle Eye Platinum RX,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,Innovative Health Reprocessed Eagle Eye Platinum RX,pullback_speed,possibly N/A (solid-state IVUS; pullback is via separate device)
+Imaging & physiology,Innovative Health Reprocessed Eagle Eye Platinum RX,physiology_indices,likely N/A (IVUS imaging catheter)
+Imaging & physiology,Innovative Health Reprocessed Eagle Eye Platinum ST RX,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,Innovative Health Reprocessed Eagle Eye Platinum ST RX,pullback_speed,possibly N/A (solid-state IVUS; pullback is via separate device)
+Imaging & physiology,Innovative Health Reprocessed Eagle Eye Platinum ST RX,physiology_indices,likely N/A (IVUS imaging catheter)
+Balloon,Ringer Perfusion Balloon Catheter,tip_profile_in,
+Balloon,Chocolate XD PTCA Balloon Catheter,tip_profile_in,
+Balloon,Pantera Pro,crossing_profile_in,
+Guide extension,CrossFAST CFM60,length_cm,
+Guide extension,CrossFAST CFM60,inner_diameter_in,
+Guide extension,CrossFAST CFM60,outer_diameter_in,
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,n_skus,
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,wire_diameter_in,"likely N/A (catheter, not wire)"
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,french_sizes,
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,sheath_compat_fr,
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,guidewire_compat_in,
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,length_cm,
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,modality,
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,frequency_mhz,"likely N/A (OCT uses light, not ultrasound)"
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,pullback_speed,
+Imaging & physiology,RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,physiology_indices,
