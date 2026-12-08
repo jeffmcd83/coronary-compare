@@ -18,15 +18,21 @@ def ps(s):
     return PI[k]
 RC=collections.defaultdict(list)
 for x in rec: RC[x['model']].append([x['recall_number'],x['date'],x['status'],x['reason'],x['matched_catalogs'],x['source'].split(' ',3)[-1] if 'http' in x['source'] else ''])
+import glob
+NA={}
+for f in sorted(glob.glob(R+'sources/pass*/na_cells.csv')):
+    for x in csv.DictReader(open(f)): NA[(x['model'],x['field'])]=x['reason']
 out=[]
 for r in rows:
     o={k:v for k,v in r.items() if v}
     o['recalls']=str(len(RC[r['model']])) if RC[r['model']] else '0 matched'
     o['_p']={k:ps(v) for k,v in prov.get(r['model'],{}).items() if r.get(k)}
     o['_p']['recalls']=ps('openFDA device recall API, exact catalog-number match in code_info; https://open.fda.gov/apis/device/recall/')
+    na={f:w for (m,f),w in NA.items() if m==r['model'] and not r.get(f)}
+    if na: o['_na']=na
     out.append(o)
 F=sorted({f for c in SECT.values() for s in c for f in s[1]})
-core={'rows':out,'sect':SECT,'labels':{f:LAB(f) for f in F},'ps':PS,'built':datetime.date.today().isoformat(),'pass':'61','sc':json.load(open(R+'supplier_columns.json') if 'R' in dir() else open('supplier_columns.json'))}
+core={'rows':out,'sect':SECT,'labels':{f:LAB(f) for f in F},'ps':PS,'built':datetime.date.today().isoformat(),'pass':'62','sc':json.load(open(R+'supplier_columns.json') if 'R' in dir() else open('supplier_columns.json'))}
 def dump(n,o):
     s=json.dumps(o,ensure_ascii=False,separators=(',',':'));open(f'{OUT}/data/{n}','w').write(s);return s
 a=dump('core.json',core);b=dump('recalls.json',RC)

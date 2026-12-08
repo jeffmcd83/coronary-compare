@@ -340,5 +340,15 @@
   "existing": "0.0172 (lesion entry; bench mean, n=5; size not stated)",
   "existing_source": "Philips US brochure \"AngioSculpt Evo \u2014 PTCA scoring balloon catheter\" D062202-00 (01/2023; \"Caution: Federal law restricts\u2026\", Philips San Diego USA) p.3 \"Lesion entry profile comparison\" chart: AngioSculpt Evo 0.0172 in (bench, n=5; protocol D045801-00 Marketing Claims Testing-2019; balloon size not stated); https://www.documents.philips.com/assets/20230525/fa96f70a511d4c46b103b00d00ec34f7.pdf (copy sources/pass41/docs/philips_angiosculpt_evo_20230525.pdf; chart crop docs/AngioSculpt_Evo_D062202-00_p3_lesion_entry_chart_220dpi.png)",
   "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass62-override",
+  "model": "Euphora",
+  "field": "fda_submission",
+  "value": "K143480, K261759 (2026-07-27: proximal-shaft material change)",
+  "source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K143480 | FDA 510(k) K261759 \"Euphora Rapid Exchange (RX) Balloon Dilatation Catheter\" (Medtronic Ireland, Special, SE 2026-07-27; predicate Euphora K143480; PTFE-based non-hydrophilic proximal-shaft material change, same model) p.1 letter, summary p.2\u20133; https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261759.pdf (copy sources/pass61/docs/K261759.pdf); Jeff-approved 2026-12-07 (pass 62)",
+  "existing": "K143480",
+  "existing_source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K143480",
+  "resolution": "Jeff-approved override"
  }
 ]

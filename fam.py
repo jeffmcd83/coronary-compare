@@ -32,6 +32,8 @@ F={
 "SION blue":("SION_blue",r"SION blue$",None,None),
 "SION black":("SION_blue",r"SION black",None,None),
 "SION blue PLUS":("SION_blue_PLUS",r"^SION blue PLUS$",None,None),
+"MINAMO blue":("MINAMO",r"^MINAMO blue$",None,None),  # pass62 Jeff-approved new row (K240387, K261746); GUDID brand "MINAMO blue" only
+"MINAMO viola":("MINAMO",r"^MINAMO viola$",None,None),  # pass62 Jeff-approved new row; separate GUDID brand (not merged, Fielder XT rule)
 "Runthrough NS":("Runthrough_NS",r"RUNTHROUGH",None,None),
 "Gaia Next":("Gaia_Next",r"Gaia Next",None,None),
 "Confianza Pro 12":("Confianza_Pro_12",r"CONFIANZA PRO 12",None,None),
@@ -57,7 +59,8 @@ F={
 "Eagle Eye Platinum RX":("Eagle_Eye_Platinum_RX",r"^Eagle Eye Platinum RX",None,None),
 "Eagle Eye Platinum ST RX":("Eagle_Eye_Platinum_RX",r"^Eagle Eye Platinum ST",None,None),
 "Refinity ST":("Refinity_ST",r"Refinity",None,None),
-"OptiCross HD":("OptiCross_HD",r"OptiCross",r"HD|6",None),
+"OptiCross HD":("OptiCross_HD",r"^OptiCross(™)? (6 )?HD$",None,None),  # pass62: tightened — old desc regex "HD|6" also caught non-HD OptiCross 6 and peripheral OptiCross 18
+"OptiCross":("OptiCross_openfda",r"^OptiCross(™)?( 6)?$",None,None),  # pass62 Jeff-approved new row: OptiCross / OptiCross 6 40 MHz (K213593, K263759)
 "Dragonfly OpStar":("Dragonfly_OpStar",r"OpStar",None,None),
 "OmniWire":("OmniWire",r"OmniWire",None,None),
 "PressureWire X":("PressureWire_X",r"PressureWire",r"Wire|WIRE|wire",r"Cable|Receiver"),
@@ -70,7 +73,7 @@ F={
 "NES Reprocessed Eagle Eye Platinum RX":("Eagle_Eye_Platinum_RX",r"^NES Reprocessed",None,None),
 "Vein360 Reprocessed Eagle Eye Platinum RX":("Eagle_Eye_Platinum_RX",r"^Vein360",None,None),
 }
-CAT={"XIENCE Skypoint":"DES","XIENCE Sierra":"DES","SYNERGY XD":"DES","SYNERGY MEGATRON":"DES","Onyx Frontier":"DES","Resolute Onyx":"DES","Orsiro Mission":"DES",
+CAT={"MINAMO blue":"Guidewire","MINAMO viola":"Guidewire","XIENCE Skypoint":"DES","XIENCE Sierra":"DES","SYNERGY XD":"DES","SYNERGY MEGATRON":"DES","Onyx Frontier":"DES","Resolute Onyx":"DES","Orsiro Mission":"DES",
 "MULTI-LINK 8":"BMS","Integrity":"BMS","REBEL":"BMS","PK Papyrus":"Covered stent","GRAFTMASTER RX":"Covered stent","AGENT":"DCB","SELUTION SLR":"DCB",
 "Launcher":"Guide catheter","Vista Brite Tip":"Guide catheter","Heartrail III":"Guide catheter",
 "Turnpike":"Microcatheter","Corsair Pro":"Microcatheter","Mamba":"Microcatheter","Twin-Pass":"Microcatheter","Finecross":"Microcatheter","Caravel":"Microcatheter",
