@@ -21,3 +21,12 @@ git checkout v1.28 -- site app/template.html && git commit -qm "Rollback to v1.2
 git subtree split --prefix site -b g2 && git push -f origin g2:gh-pages && git branch -D g2
 ```
 Fast path (exactly what was live before): `git push -f origin 35067be:refs/heads/gh-pages`, then fix master as above.
+
+---
+
+## v1.30 (2026-12-07, Privacy wording softened) → previous v1.29 (b68a6cc; gh-pages a050705)
+```bash
+cd /workspace/coronary-specs && git pull -q --rebase --autostash
+git checkout v1.29 -- site app/template.html && git commit -qm "Rollback to v1.29" && git push -q origin master
+git subtree split --prefix site -b g2 && git push -f origin g2:gh-pages && git branch -D g2
+```
