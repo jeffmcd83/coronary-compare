@@ -64,3 +64,6 @@ Live root = v1.28 · pass 62 (sw cache cor-live-1930a842-v1.28); /preview/ = pas
 - **To go live on "push live":** merge `ai/hide-wrangler` into master (no force), then publish `site/` to gh-pages with the normal subtree step (`git subtree split --prefix site -b g2; git push origin g2:gh-pages`), which must not use `publish.sh`'s force option or rebuild/refresh data. Then wait for the Workers build on gh-pages and verify /wrangler.jsonc and /.gitignore return 404 and the UI loads.
 - **Rollback:** remove `site/.assetsignore` (and its copy on gh-pages via the same subtree step). The config files become public again on the next deploy.
 - **Live verification (2026-12-08, after the Cloudflare Workers build on gh-pages succeeded):** /wrangler.jsonc 404, /.gitignore 404, /.assetsignore 404, /HANDOFF.md 404; / 200, /data/core.json 200, /sw.js 200, /manifest.webmanifest 200, /preview/ 200. Headless Chrome: table renders, no page errors.
+
+## Status 2026-12-16 (pass 63, /preview/ only)
+/preview/ = pass 63 (ROTAPRO non-US Console Guide citations fixed: 2 cells re-sourced to BSC US ROTAPRO page, 4 blanked; fill 95.3% -> 94.9%). Live root unchanged (v1.30 UI, data pass 62, gh-pages d6b89c3). Not released; needs Jeff's explicit "push live".

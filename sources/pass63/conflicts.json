@@ -1,0 +1,50 @@
+{
+ "pass": "pass63",
+ "nonUS_documents": [
+  {
+   "document": "BSC ROTAPRO Console Guide IC-566001-AB (AUG2018)",
+   "library_status": "excluded from cardio-sources coronary seed (OUS)",
+   "evidence": "p.13: \"Information contained herein is for use or distribution outside the US, France, and Japan only.\"",
+   "local_copy": "sources/pass12/docs/rotapro-console.pdf"
+  }
+ ],
+ "blanked": [
+  {
+   "pass": "pass63-blank-nonUS",
+   "model": "ROTAPRO",
+   "field": "crossing_profile_in",
+   "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+   "existing": "Burr OD 0.049 (1.25 mm) / 0.059 (1.50) / 0.069 (1.75) / 0.079 (2.00) / 0.085 (2.15) / 0.089 (2.25) / 0.094 (2.38) / 0.098 in (2.50 mm)",
+   "existing_source": "BSC ROTAPRO Console Guide — Burr & Catheter Sizing table (Burr Diameter Inches) p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+   "resolution": "blanked: only source is non-US"
+  },
+  {
+   "pass": "pass63-blank-nonUS",
+   "model": "ROTAPRO",
+   "field": "tip_profile_in",
+   "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+   "existing": "Burr diameter 0.049–0.098 in (1.25–2.50 mm; size-dependent)",
+   "existing_source": "BSC ROTAPRO Console Guide — Burr & Catheter Sizing table p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+   "resolution": "blanked: only source is non-US"
+  },
+  {
+   "pass": "pass63-blank-nonUS",
+   "model": "ROTAPRO",
+   "field": "guide_compat",
+   "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+   "existing": "Min guide ID: 1.25/1.50 mm 0.060/0.063 in (6F); 1.75 0.073 (7F); 2.00/2.15 0.083/0.089 (8F); 2.25/2.38 0.093/0.098 (9F); 2.50 0.102 in (10F)",
+   "existing_source": "BSC ROTAPRO Console Guide p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+   "resolution": "blanked: only source is non-US"
+  },
+  {
+   "pass": "pass63-blank-nonUS",
+   "model": "ROTAPRO",
+   "field": "pulses_or_runs",
+   "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+   "existing": "Recommended burr speed 160000–180000 RPM (1.25–2.00 mm); 140000–160000 RPM (≥2.15 mm)",
+   "existing_source": "BSC ROTAPRO Console Guide — Burr & Catheter Sizing / Recommended Burr Speed p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+   "resolution": "blanked: only source is non-US"
+  }
+ ],
+ "note_not_changed": "ROTAPRO guidewire_compat_in \"0.049, 0.059, 0.069, 0.079, 0.085, 0.089, 0.094, 0.098 in\" is built from GUDID device_sizes typed \"Guidewire Diameter\" (mm, converted to in by build_master.py line 41); the numbers equal the burr diameters in inches. Not cited to the Console Guide, so not changed in pass 63; flagged for Jeff."
+}

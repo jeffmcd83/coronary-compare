@@ -350,5 +350,41 @@
   "existing": "K143480",
   "existing_source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K143480",
   "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass63-blank-nonUS",
+  "model": "ROTAPRO",
+  "field": "crossing_profile_in",
+  "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+  "existing": "Burr OD 0.049 (1.25 mm) / 0.059 (1.50) / 0.069 (1.75) / 0.079 (2.00) / 0.085 (2.15) / 0.089 (2.25) / 0.094 (2.38) / 0.098 in (2.50 mm)",
+  "existing_source": "BSC ROTAPRO Console Guide \u2014 Burr & Catheter Sizing table (Burr Diameter Inches) p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "resolution": "blanked: only source is non-US"
+ },
+ {
+  "pass": "pass63-blank-nonUS",
+  "model": "ROTAPRO",
+  "field": "tip_profile_in",
+  "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+  "existing": "Burr diameter 0.049\u20130.098 in (1.25\u20132.50 mm; size-dependent)",
+  "existing_source": "BSC ROTAPRO Console Guide \u2014 Burr & Catheter Sizing table p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "resolution": "blanked: only source is non-US"
+ },
+ {
+  "pass": "pass63-blank-nonUS",
+  "model": "ROTAPRO",
+  "field": "guide_compat",
+  "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+  "existing": "Min guide ID: 1.25/1.50 mm 0.060/0.063 in (6F); 1.75 0.073 (7F); 2.00/2.15 0.083/0.089 (8F); 2.25/2.38 0.093/0.098 (9F); 2.50 0.102 in (10F)",
+  "existing_source": "BSC ROTAPRO Console Guide p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "resolution": "blanked: only source is non-US"
+ },
+ {
+  "pass": "pass63-blank-nonUS",
+  "model": "ROTAPRO",
+  "field": "pulses_or_runs",
+  "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+  "existing": "Recommended burr speed 160000\u2013180000 RPM (1.25\u20132.00 mm); 140000\u2013160000 RPM (\u22652.15 mm)",
+  "existing_source": "BSC ROTAPRO Console Guide \u2014 Burr & Catheter Sizing / Recommended Burr Speed p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "resolution": "blanked: only source is non-US"
  }
 ]
