@@ -67,3 +67,6 @@ Live root = v1.28 · pass 62 (sw cache cor-live-1930a842-v1.28); /preview/ = pas
 
 ## Status 2026-12-16 (pass 63, /preview/ only)
 /preview/ = pass 63 (ROTAPRO non-US Console Guide citations fixed: 2 cells re-sourced to BSC US ROTAPRO page, 4 blanked; fill 95.3% -> 94.9%). Live root unchanged (v1.30 UI, data pass 62, gh-pages d6b89c3). Not released; needs Jeff's explicit "push live".
+
+## Status 2026-12-16 — LIVE v1.31 = pass 63 + 63b (Jeff, own chat: "It's compatible with rotawire floppy and extra support. and push live.")
+Pass 63b: ROTAPRO guidewire_compat_in -> "ROTAWIRE Drive Floppy; ROTAWIRE Drive Extra Support" (BSC US ROTAPRO page; old GUDID burr-diameter value logged as superseded). Preview tag preview-pass63b (master 43e8d31). Release v1.31 via release.sh: root sw cache cor-live-3ee6fec1-v1.31; root data = preview pass 63. Rollback: git checkout d6b89c3 -- site (previous live root, v1.30 / data pass 62), commit, subtree-push gh-pages.
