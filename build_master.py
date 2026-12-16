@@ -105,7 +105,7 @@ import glob as _gg
 for _v in [dict(v,_pf=_f.split('/')[1]) for _f in sorted(_gg.glob('sources/pass*/override.csv')) for v in csv.DictReader(open(_f))]:
     _pf=_v.pop('_pf')
     _r=byname[_v['model']];_old=_r.get(_v['field'],'')
-    _conf.append({'pass':_pf+'-override',**_v,'existing':_old,'existing_source':prov[_v['model']].get(_v['field'],''),'resolution':'Jeff-approved override'})
+    _conf.append({'pass':_pf+'-override',**_v,'existing':_old,'existing_source':prov[_v['model']].get(_v['field'],''),'resolution':_v.get('resolution') or 'Jeff-approved override'})
     _r[_v['field']]=_v['value'];prov[_v['model']][_v['field']]=_v['source']
 # Pass 63 (2026-12-16): blank cells whose only source is a non-US document (sources/passNN/blank.csv: model,field,reason); old value logged in conflicts
 for _f in sorted(_gg.glob('sources/pass*/blank.csv')):

@@ -352,6 +352,16 @@
   "resolution": "Jeff-approved override"
  },
  {
+  "pass": "pass63b-override",
+  "model": "ROTAPRO",
+  "field": "guidewire_compat_in",
+  "value": "ROTAWIRE Drive Floppy; ROTAWIRE Drive Extra Support",
+  "source": "BSC US ROTAPRO Rotational Atherectomy System page, Product specifications > Guidewires section (\"Designed for use with ROTAPRO Rotational Atherectomy System, the ROTAWIRE Drive Guidewires provide two types of support...\") and ROTAWIRE DRIVE tab \"Two different wire profiles\" (ROTAWIRE Drive Floppy; ROTAWIRE Drive Extra Support); Ordering information > ROTAWIRE Drive Guidewire table (H749 3946200 5 ROTAWIRE Drive Floppy Guide Wire; H749 3946300 5 ROTAWIRE Drive Extra Support Guide Wire) p.web; https://www.bostonscientific.com/us/en/healthcare-professionals/products/atherectomy-systems/rotapro-rotational-atherectomy-system/fp00000337.html (saved copy sources/pass13/docs/rotapro-bsc-us-page.html). Dimensions not included: same page labels them inconsistently (text \"0.009 in body with 0.014 in Spring Tip Diameter\" vs ordering table \"Spring Tip Diameter 0.009 inch / Maximum Diameter 0.014 inch\"). Jeff confirmed 2026-12-16",
+  "resolution": "Superseded: GUDID device_sizes typed \"Guidewire Diameter\" actually hold burr diameters (mm, converted to in by build_master.py); replaced by OEM US ROTAPRO page wire names. Jeff confirmed 2026-12-16",
+  "existing": "0.049, 0.059, 0.069, 0.079, 0.085, 0.089, 0.094, 0.098 in",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 20 device identifiers, brand \"ROTAPRO\u2122\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22ROTAPRO%22"
+ },
+ {
   "pass": "pass63-blank-nonUS",
   "model": "ROTAPRO",
   "field": "crossing_profile_in",
