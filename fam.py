@@ -6,6 +6,7 @@ F={
 "SYNERGY MEGATRON":("SYNERGY_MEGATRON",r"MEGATRON",None,None),
 "Onyx Frontier":("Onyx_Frontier",r"Onyx Frontier",None,None),
 "Resolute Onyx":("Resolute_Onyx",r"Resolute Onyx",None,None),
+"Resolute Integrity":("Integrity",r"^Resolute Integrity",None,None),  # pass64b Jeff-approved new row (t83u); GUDID file Integrity.json holds brand "Resolute Integrity™" (96 DIs, all Not in Commercial Distribution since 2026-04-13)
 "Orsiro Mission":("Orsiro_Mission",r"^Orsiro Mission$",None,None),
 "MULTI-LINK 8":("MULTI-LINK_8",r"MULTI-LINK 8",None,None),
 "Integrity":("Integrity",r"^Integrity$",None,None),
@@ -54,6 +55,7 @@ F={
 "Diamondback 360 Coronary OAS":("Diamondback_360_Coronary_OAS",r"Coro",None,None),
 "ELCA Coronary Laser Atherectomy":("ELCA_Coronary_Laser_Atherectomy",r"ELCA",None,None),
 "Shockwave C2+":("Shockwave_C2+",r"C2\+",None,None),
+"Shockwave C2":("Shockwave_C2+",r"with the Shockwave C2 Coronary IVL Catheter$",None,None),  # pass64b Jeff-approved new row (t83u); original C2 only (not C2+/Aero/Aero Fly)
 "Shockwave C2 Aero":("Shockwave_C2+",r"C2 Aero Coronary",None,None),
 "Shockwave C2 Aero Fly":("Shockwave_C2_Aero_Fly",r"C2 Aero Fly",None,None),
 "Eagle Eye Platinum RX":("Eagle_Eye_Platinum_RX",r"^Eagle Eye Platinum RX",None,None),
@@ -73,12 +75,12 @@ F={
 "NES Reprocessed Eagle Eye Platinum RX":("Eagle_Eye_Platinum_RX",r"^NES Reprocessed",None,None),
 "Vein360 Reprocessed Eagle Eye Platinum RX":("Eagle_Eye_Platinum_RX",r"^Vein360",None,None),
 }
-CAT={"MINAMO blue":"Guidewire","MINAMO viola":"Guidewire","XIENCE Skypoint":"DES","XIENCE Sierra":"DES","SYNERGY XD":"DES","SYNERGY MEGATRON":"DES","Onyx Frontier":"DES","Resolute Onyx":"DES","Orsiro Mission":"DES",
+CAT={"MINAMO blue":"Guidewire","MINAMO viola":"Guidewire","XIENCE Skypoint":"DES","XIENCE Sierra":"DES","SYNERGY XD":"DES","SYNERGY MEGATRON":"DES","Onyx Frontier":"DES","Resolute Onyx":"DES","Resolute Integrity":"DES","Orsiro Mission":"DES",
 "MULTI-LINK 8":"BMS","Integrity":"BMS","REBEL":"BMS","PK Papyrus":"Covered stent","GRAFTMASTER RX":"Covered stent","AGENT":"DCB","SELUTION SLR":"DCB",
 "Launcher":"Guide catheter","Vista Brite Tip":"Guide catheter","Heartrail III":"Guide catheter",
 "Turnpike":"Microcatheter","Corsair Pro":"Microcatheter","Mamba":"Microcatheter","Twin-Pass":"Microcatheter","Finecross":"Microcatheter","Caravel":"Microcatheter",
 "GuideLiner V3":"Guide extension","Guidezilla II":"Guide extension","Telescope":"Guide extension","TrapLiner":"Guide extension",
-"ROTAPRO":"Atherectomy & IVL","Diamondback 360 Coronary OAS":"Atherectomy & IVL","ELCA Coronary Laser Atherectomy":"Atherectomy & IVL","Shockwave C2+":"Atherectomy & IVL","Shockwave C2 Aero":"Atherectomy & IVL","Shockwave C2 Aero Fly":"Atherectomy & IVL",
+"ROTAPRO":"Atherectomy & IVL","Diamondback 360 Coronary OAS":"Atherectomy & IVL","ELCA Coronary Laser Atherectomy":"Atherectomy & IVL","Shockwave C2+":"Atherectomy & IVL","Shockwave C2":"Atherectomy & IVL","Shockwave C2 Aero":"Atherectomy & IVL","Shockwave C2 Aero Fly":"Atherectomy & IVL",
 "Export Advance":"Thrombectomy","AngioJet AVX":"Thrombectomy","AngioJet Spiroflex":"Thrombectomy"}
 for k in F:
     if k not in CAT:

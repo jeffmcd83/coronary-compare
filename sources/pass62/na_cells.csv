@@ -58,3 +58,5 @@ RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 t
 RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,frequency_mhz,"OCT uses light, not ultrasound"
 OptiCross,wire_diameter_in,"catheter, not wire"
 OptiCross,physiology_indices,IVUS imaging catheter
+Shockwave C2,burr_sizes_mm,no burr/crown
+Shockwave C2,sheath_compat_fr,delivered through guide; guide_compat filled

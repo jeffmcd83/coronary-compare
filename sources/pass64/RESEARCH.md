@@ -21,3 +21,20 @@ ROTAPRO guidewire_compat_in: none of the ROTAPRO documents names ROTAWIRE Drive 
 
 Applied: sources/pass64/values.csv (2 re-sources). Filled 0, re-sourced 2, conflicts 0, rows added 0.
 Fill 953/1004 = 94.9% before and after (N/A excluded, 59 N/A). Rows 80.
+
+## Pass 64b — Jeff approved adding both new rows and releasing live (t83u, 2026-12-21: "Sure plz add and push live")
+
+New rows via fam.py (GUDID-backed, like pass 62 MINAMO/OptiCross):
+- **Resolute Integrity** (DES, MEDTRONIC, INC.): raw/udi/Integrity.json brand "Resolute Integrity™", 96 DIs, catalogs RSINT…UX (RX) + RSINT…W (OTW); product code NIQ; P110013. All 96 DIs "Not in Commercial Distribution", end date 2026-04-13 (pass 27 note). Not marked DISCONTINUED in fda_submission because PMA status was not checked (no web).
+  - IFU P110013S005c = M724130B001 Rev 1C, "Rapid Exchange Delivery System" only (no OTW mention). Specs taken from Table 1-1 (printed p.1 = PDF p.4), 1.1 (p.2), 1.2 (p.3), Table 1-2 (p.2), Table 1-3 (p.4–5).
+  - Filled from IFU: drug, drug_dose, polymer, platform_alloy, strut_thickness_um (0.0035 in = 88.9 µm → 89), nominal_pressure_atm, rbp_atm, delivery_length_cm, guide_compat; diameters_mm/lengths_mm re-cited to IFU (same as GUDID).
+  - Left blank: crossing_profile_in, max_expansion_mm (not in IFU). Guidewire compatibility 0.014 in (Table 1-1) is not a DES display attribute. MRI: MR Conditional (5.7, p.8) — no MRI attribute in the guide.
+  - Catalog note: GUDID lists 48 OTW (…W) catalogs although this IFU covers RX only.
+- **Shockwave C2** (Atherectomy & IVL, Shockwave Medical, Inc.): raw/udi/Shockwave_C2+.json brand "Shockwave IVL System with the Shockwave C2 Coronary IVL Catheter", 4 DIs C2IVL2512/3012/3512/4012, P200039, QMG, in commercial distribution.
+  - IFU PN 62185 Rev G / LBL 63927 Rev G (Nov 2025). Filled from IFU: guidewire_compat_in, nominal_pressure_atm 6, rbp_atm 10, crossing_profile_in, guide_compat, pulses_or_runs; diameters/lengths/length_cm re-cited to IFU (same as GUDID).
+  - pulses: sequence chart p.6 gives max 10 continuous pulses per cycle; "Maximum Total Pulses Per Catheter: Displayed on generator" — no 120-pulse figure in C2 IFU (Rev F or G), so not copied from C2+.
+  - sheath_compat_fr: GUDID "Introducer Sheath Compatibility" 6 Fr cleared (sources/pass64b/blank.csv) → N/A like C2+/Aero/Aero Fly; 6 Fr guide compatibility is in guide_compat.
+  - Left blank: french_sizes, tip_profile_in (no tip number in IFU), same as C2+ legacy gaps.
+  - N/A added: Shockwave C2 burr_sizes_mm, sheath_compat_fr (sources/pass62/na_cells.csv).
+- Conflict log: 2 format-only entries (Shockwave C2 guidewire_compat_in "0.014 in" → "0.014 in (0.36 mm)"; nominal_pressure_atm "6 atm" → "6"; GUDID vs IFU, same values, IFU applied) + 1 cleared entry (sheath_compat_fr).
+- Fill: 94.9% (953/1004, 80 rows) → 94.7% (983/1038, 82 rows; 61 N/A). Backups *.pre-pass64b.*.

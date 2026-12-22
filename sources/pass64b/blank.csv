@@ -1,0 +1,2 @@
+model,field,reason
+Shockwave C2,sheath_compat_fr,"Cleared in pass 64b: GUDID device_sizes type ""Introducer Sheath Compatibility"" = 6 Fr is the guiding-catheter compatibility for this guide-delivered catheter (Shockwave C2 US IFU PN 62185 Rev G p.1: ""compatible with a 6F guiding catheter and extensions""; Warning 7 ""inserted through a 6F guiding catheter at least 0.068 in (1.72 mm) ID""), shown in guide_compat; same treatment as Shockwave C2+/C2 Aero/C2 Aero Fly (sheath_compat_fr = N/A, pass 62)"

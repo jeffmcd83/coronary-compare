@@ -72,6 +72,24 @@
   "existing_source": "GUDID (AccessGUDID v3 device lookup API; not yet in openFDA UDI) \u2014 32 device identifiers, brand \"SELUTION SLR\u2122 014 PTCA Drug-Eluting Balloon\"; record-level device_sizes; https://accessgudid.nlm.nih.gov/devices/search?query=%22SELUTION+SLR%E2%84%A2+014+PTCA+Drug-Eluting+Balloon%22"
  },
  {
+  "pass": "pass64",
+  "model": "Shockwave C2",
+  "field": "guidewire_compat_in",
+  "value": "0.014 in (0.36 mm)",
+  "source": "Shockwave C2 Coronary IVL Catheter US IFU PN 62185 Rev G / LBL 63927 Rev G (November 2025) \u2014 Device Description guidewire lumen (\"use of a 0.014\u201d (0.36 mm) guidewire\") p.1; Warning 7 p.1; Devices Required But Not Supplied p.6; Jeff Drive upload 2026-12-20, staged copy /workspace/drive-staging-2026-12-21/coronary/PN-62185-Rev-G_Shockwave-C2-IVL-Catheter-IFU-US.pdf",
+  "existing": "0.014 in",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 4 device identifiers, brand \"Shockwave IVL System with the Shockwave C2 Coronary IVL Catheter\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22Shockwave%20IVL%20System%20with%20the%20Shockwave%20C2%20Coronary%20IVL%20Catheter%22"
+ },
+ {
+  "pass": "pass64",
+  "model": "Shockwave C2",
+  "field": "nominal_pressure_atm",
+  "value": "6",
+  "source": "Shockwave C2 Coronary IVL Catheter US IFU PN 62185 Rev G / LBL 63927 Rev G (November 2025) \u2014 Balloon Compliance Chart note ** \"6 atm is nominal balloon pressure and post-treatment pressure\" p.6; Jeff Drive upload 2026-12-20, staged copy /workspace/drive-staging-2026-12-21/coronary/PN-62185-Rev-G_Shockwave-C2-IVL-Catheter-IFU-US.pdf",
+  "existing": "6 atm",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 4 device identifiers, brand \"Shockwave IVL System with the Shockwave C2 Coronary IVL Catheter\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22Shockwave%20IVL%20System%20with%20the%20Shockwave%20C2%20Coronary%20IVL%20Catheter%22"
+ },
+ {
   "pass": "pass28-override",
   "model": "Orsiro Mission",
   "field": "diameters_mm",
@@ -396,5 +414,14 @@
   "existing": "Recommended burr speed 160000\u2013180000 RPM (1.25\u20132.00 mm); 140000\u2013160000 RPM (\u22652.15 mm)",
   "existing_source": "BSC ROTAPRO Console Guide \u2014 Burr & Catheter Sizing / Recommended Burr Speed p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
   "resolution": "blanked: only source is non-US"
+ },
+ {
+  "pass": "pass64b-blank-nonUS",
+  "model": "Shockwave C2",
+  "field": "sheath_compat_fr",
+  "reason": "Cleared in pass 64b: GUDID device_sizes type \"Introducer Sheath Compatibility\" = 6 Fr is the guiding-catheter compatibility for this guide-delivered catheter (Shockwave C2 US IFU PN 62185 Rev G p.1: \"compatible with a 6F guiding catheter and extensions\"; Warning 7 \"inserted through a 6F guiding catheter at least 0.068 in (1.72 mm) ID\"), shown in guide_compat; same treatment as Shockwave C2+/C2 Aero/C2 Aero Fly (sheath_compat_fr = N/A, pass 62)",
+  "existing": "6 Fr",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 4 device identifiers, brand \"Shockwave IVL System with the Shockwave C2 Coronary IVL Catheter\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22Shockwave%20IVL%20System%20with%20the%20Shockwave%20C2%20Coronary%20IVL%20Catheter%22",
+  "resolution": "cleared: see reason"
  }
 ]

@@ -1,0 +1,60 @@
+model,field,reason
+ROTAPRO,sheath_compat_fr,delivered through guide; guide_compat filled
+ROTAPRO,nominal_pressure_atm,no balloon
+ROTAPRO,rbp_atm,no balloon
+Diamondback 360 Precision,nominal_pressure_atm,no balloon
+Diamondback 360 Precision,rbp_atm,no balloon
+ELCA Coronary Laser Atherectomy,burr_sizes_mm,no burr/crown
+ELCA Coronary Laser Atherectomy,nominal_pressure_atm,no balloon
+ELCA Coronary Laser Atherectomy,rbp_atm,no balloon
+Shockwave C2+,burr_sizes_mm,no burr/crown
+Shockwave C2+,sheath_compat_fr,delivered through guide; guide_compat filled
+Shockwave C2 Aero,burr_sizes_mm,no burr/crown
+Shockwave C2 Aero,sheath_compat_fr,delivered through guide; guide_compat filled
+Shockwave C2 Aero Fly,burr_sizes_mm,no burr/crown
+Shockwave C2 Aero Fly,sheath_compat_fr,delivered through guide; guide_compat filled
+Eagle Eye Platinum RX,wire_diameter_in,"catheter, not wire"
+Eagle Eye Platinum RX,pullback_speed,solid-state IVUS; pullback is via separate device
+Eagle Eye Platinum RX,physiology_indices,IVUS imaging catheter
+Eagle Eye Platinum ST RX,wire_diameter_in,"catheter, not wire"
+Eagle Eye Platinum ST RX,pullback_speed,solid-state IVUS; pullback is via separate device
+Eagle Eye Platinum ST RX,physiology_indices,IVUS imaging catheter
+Refinity ST,wire_diameter_in,"catheter, not wire"
+Refinity ST,physiology_indices,IVUS imaging catheter
+OptiCross HD,wire_diameter_in,"catheter, not wire"
+OptiCross HD,physiology_indices,IVUS imaging catheter
+Dragonfly OpStar,wire_diameter_in,"catheter, not wire"
+Dragonfly OpStar,frequency_mhz,"OCT uses light, not ultrasound"
+OmniWire,french_sizes,device is the wire
+OmniWire,sheath_compat_fr,device is the wire
+OmniWire,guidewire_compat_in,device is the wire
+OmniWire,frequency_mhz,pressure wire/microcatheter
+OmniWire,pullback_speed,pressure wire/microcatheter
+PressureWire X,french_sizes,device is the wire
+PressureWire X,sheath_compat_fr,device is the wire
+PressureWire X,guidewire_compat_in,device is the wire
+PressureWire X,frequency_mhz,pressure wire/microcatheter
+PressureWire X,pullback_speed,pressure wire/microcatheter
+COMET II,french_sizes,device is the wire
+COMET II,sheath_compat_fr,device is the wire
+COMET II,guidewire_compat_in,device is the wire
+COMET II,frequency_mhz,pressure wire/microcatheter
+COMET II,pullback_speed,pressure wire/microcatheter
+Navvus II,frequency_mhz,pressure wire/microcatheter
+Navvus II,pullback_speed,pressure wire/microcatheter
+NES Reprocessed Eagle Eye Platinum RX,wire_diameter_in,"catheter, not wire"
+NES Reprocessed Eagle Eye Platinum RX,pullback_speed,solid-state IVUS; pullback is via separate device
+NES Reprocessed Eagle Eye Platinum RX,physiology_indices,IVUS imaging catheter
+Vein360 Reprocessed Eagle Eye Platinum RX,wire_diameter_in,"catheter, not wire"
+Vein360 Reprocessed Eagle Eye Platinum RX,pullback_speed,solid-state IVUS; pullback is via separate device
+Vein360 Reprocessed Eagle Eye Platinum RX,physiology_indices,IVUS imaging catheter
+Innovative Health Reprocessed Eagle Eye Platinum RX,wire_diameter_in,"catheter, not wire"
+Innovative Health Reprocessed Eagle Eye Platinum RX,pullback_speed,solid-state IVUS; pullback is via separate device
+Innovative Health Reprocessed Eagle Eye Platinum RX,physiology_indices,IVUS imaging catheter
+Innovative Health Reprocessed Eagle Eye Platinum ST RX,wire_diameter_in,"catheter, not wire"
+Innovative Health Reprocessed Eagle Eye Platinum ST RX,pullback_speed,solid-state IVUS; pullback is via separate device
+Innovative Health Reprocessed Eagle Eye Platinum ST RX,physiology_indices,IVUS imaging catheter
+RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,wire_diameter_in,"catheter, not wire"
+RAYWATT FASTER OCT Imaging System (RV201) with Chouette Imaging Catheter CH-01 through CH-04,frequency_mhz,"OCT uses light, not ultrasound"
+OptiCross,wire_diameter_in,"catheter, not wire"
+OptiCross,physiology_indices,IVUS imaging catheter

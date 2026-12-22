@@ -32,7 +32,7 @@ for r in rows:
     if na: o['_na']=na
     out.append(o)
 F=sorted({f for c in SECT.values() for s in c for f in s[1]})
-core={'rows':out,'sect':SECT,'labels':{f:LAB(f) for f in F},'ps':PS,'built':datetime.date.today().isoformat(),'pass':'64','sc':json.load(open(R+'supplier_columns.json') if 'R' in dir() else open('supplier_columns.json'))}
+core={'rows':out,'sect':SECT,'labels':{f:LAB(f) for f in F},'ps':PS,'built':datetime.date.today().isoformat(),'pass':'64b','sc':json.load(open(R+'supplier_columns.json') if 'R' in dir() else open('supplier_columns.json'))}
 def dump(n,o):
     s=json.dumps(o,ensure_ascii=False,separators=(',',':'));open(f'{OUT}/data/{n}','w').write(s);return s
 a=dump('core.json',core);b=dump('recalls.json',RC)

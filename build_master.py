@@ -113,7 +113,7 @@ for _f in sorted(_gg.glob('sources/pass*/blank.csv')):
     for _v in csv.DictReader(open(_f)):
         _r=byname[_v['model']];_old=_r.get(_v['field'],'')
         if not _old: continue
-        _conf.append({'pass':_pf+'-blank-nonUS',**_v,'existing':_old,'existing_source':prov[_v['model']].get(_v['field'],''),'resolution':'blanked: only source is non-US'})
+        _conf.append({'pass':_pf+'-blank-nonUS',**_v,'existing':_old,'existing_source':prov[_v['model']].get(_v['field'],''),'resolution':_v.get('resolution') or ('cleared: see reason' if _pf=='pass64b' else 'blanked: only source is non-US')})
         _r[_v['field']]='';prov[_v['model']].pop(_v['field'],None)
 json.dump(_conf,open('sources/conflicts_passes.json','w'),indent=1)
 # STANDING_DECISIONS 2026-10-16 (Jeff): display rename after all passes applied (keeps earlier pass keys valid)
