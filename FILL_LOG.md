@@ -576,3 +576,7 @@ Counts: filled 0, re-sourced 2, conflicts 0, rows added 0. Fill 94.9% (953/1004)
 Resolute Integrity: specs from Medtronic US IFU M724130B001 Rev 1C (P110013S005c): drug Zotarolimus; dose ~1.6 µg/mm², max 380 µg; BioLinx (Parylene C primer); cobalt-based alloy ASTM F562; strut 0.0035 in (89 µm); NP 9 atm; RBP 16 atm (2.25–3.5) / 15 atm (4.0); 140 cm RX; guide ≥5 Fr. GUDID: 96 DIs, all Not in Commercial Distribution since 2026-04-13.
 Shockwave C2: specs from US IFU PN 62185 Rev G: 2.5–4.0 × 12 mm; 138 cm; 0.014 in wire; NP 6 atm; RBP 10 atm; folded 0.044/0.045/0.047 in; 6 Fr guide (min 0.068 in ID); 10 pulses/cycle, ≤80 per segment (per-catheter max not stated). sheath_compat_fr cleared to N/A (GUDID 6 Fr = guide compatibility).
 Rows 80 → 82. Fill 94.9% (953/1004) → 94.7% (983/1038), N/A excluded. Details: sources/pass64/RESEARCH.md (pass 64b).
+
+## Pass 65 — Resolute Integrity labeled DISCONTINUED (Jeff t84u 2026-12-21) — feature branch pass65-resolute-integrity-status + /preview/ only
+Convention (STANDING_DECISIONS 2026-10-17 pass 28): discontinued rows kept, marked DISCONTINUED in fda_submission (Integrity BMS, MULTI-LINK 8 BMS).
+Resolute Integrity fda_submission: "P110013" → "P110013 — DISCONTINUED: all 96 GUDID DIs Not in Commercial Distribution since 2026-04-13" (sources/pass65/override.csv; old value logged in conflicts_passes.json). Fill unchanged 94.7% (983/1038; 82 rows).
