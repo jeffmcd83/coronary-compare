@@ -1,0 +1,3 @@
+model,field,old,new,old_source,new_source,action
+Shockwave C2+,crossing_profile_in,"0.044 (2.5) / 0.045 (3.0–3.5) / 0.047 (4.0) in max","0.044 (2.5) / 0.045 (3.0–3.5) / 0.047 (4.0) in max","Shockwave C2+ Tech Sheet (brochure) p.2","Shockwave C2+ US IFU PN 64192 Rev D / LBL 64191 Rev E p.6",re-sourced (IFU > brochure)
+Shockwave C2+,guide_compat,"5 Fr; 0.014 in wire","5 Fr; 0.014 in wire","Shockwave C2+ Tech Sheet (brochure) p.2","Shockwave C2+ US IFU PN 64192 Rev D / LBL 64191 Rev E p.1",re-sourced (IFU > brochure)

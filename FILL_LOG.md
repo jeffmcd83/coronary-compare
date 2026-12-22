@@ -566,3 +566,8 @@ Counts: filled 0, re-sourced 2, blanked 4, N/A 0, rows added 0. Fill 95.3% (957/
 
 ## Pass 63b — ROTAPRO guidewire compatibility (Jeff confirmed 2026-12-16) — preview, then released live as v1.31 on Jeff's "push live"
 ROTAPRO guidewire_compat_in: "0.049, 0.059, 0.069, 0.079, 0.085, 0.089, 0.094, 0.098 in" (GUDID "Guidewire Diameter", actually burr diameters) -> "ROTAWIRE Drive Floppy; ROTAWIRE Drive Extra Support" (BSC US ROTAPRO page, Guidewires section / ROTAWIRE DRIVE tab / ordering table; Jeff confirmed 2026-12-16). Old value logged as superseded (conflicts_passes.json, pass63b-override). Fill unchanged 94.9% (953/1004). Details: sources/pass63b/RESEARCH.md.
+
+## Pass 64 — fill pass from Jeff's 2026-12-20 Drive upload (11 new Coronary PDFs, staged by Grok Bot) — Mon 2026-12-21 — feature branch pass64-dec20-drive only
+Both BSC ROTAPRO PIs (51218033-01B, 51569590-01A) are Peripheral ROTAPRO IFUs → not used for coronary ROTAPRO. ROTAPRO Console User's Manual 51462559-01A (English pp.2–23): no recommended rpm / burr inch / guide ID / RotaWire names. ASAHI catalog K21246 B already cited; MINAMO sellsheet is original MINAMO (sibling of blue/viola). NC Euphora brochure/barcodes: no crossing profile. Resolute Integrity DES IFU and Shockwave C2 IFUs (Rev F/G): models not in guide → new-row candidates for Jeff.
+Shockwave C2+ crossing_profile_in and guide_compat re-sourced (values unchanged) from C2+ Tech Sheet (brochure) p.2 to C2+ US IFU PN 64192 Rev D / LBL 64191 Rev E pp.6 and 1.
+Counts: filled 0, re-sourced 2, conflicts 0, rows added 0. Fill 94.9% (953/1004) unchanged, N/A excluded. Backups: *.pre-pass64.*. Details: sources/pass64/.
