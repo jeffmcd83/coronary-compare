@@ -1,0 +1,437 @@
+[
+ {
+  "pass": "pass04",
+  "model": "Caravel",
+  "field": "tip_od_fr",
+  "value": "Tip entry 1.4 Fr (0.48 mm)",
+  "source": "Asahi Intecc USA \"All ASAHI Product\" catalog K21246 Rev B (brochure) p.26; https://asahi-inteccusa-medical.com/wp-content/uploads/2021/10/All-ASAHI-Product_K21246_B_LC_1.0.pdf",
+  "existing": "Distal OD 0.62 mm; proximal 0.85 mm (nominal)",
+  "existing_source": "FDA 510(k) summary K152447 \u2014 K152447 p.5; https://www.accessdata.fda.gov/cdrh_docs/pdf15/K152447.pdf"
+ },
+ {
+  "pass": "pass04",
+  "model": "Corsair Pro",
+  "field": "shaft_od_fr",
+  "value": "Distal 2.6 Fr (0.87 mm); proximal 2.8 Fr (0.93 mm)",
+  "source": "Asahi Intecc USA \"All ASAHI Product\" catalog K21246 Rev B (brochure) p.26; https://asahi-inteccusa-medical.com/wp-content/uploads/2021/10/All-ASAHI-Product_K21246_B_LC_1.0.pdf",
+  "existing": "Nominal OD 0.93 mm",
+  "existing_source": "FDA 510(k) summary K161126 \u2014 K161126 p.5; https://www.accessdata.fda.gov/cdrh_docs/pdf16/K161126.pdf"
+ },
+ {
+  "pass": "pass06",
+  "model": "Eagle Eye Platinum RX",
+  "field": "length_cm",
+  "value": "150 (usable)",
+  "source": "Philips Eagle Eye Platinum RX IFU p.1; https://www.documents.philips.com/assets/Instruction%20for%20Use/20220308/ae6b05bcbf4b447a80c0ae520172add7.pdf?feed=ifu_docs_feed",
+  "existing": "150 cm",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 2 device identifiers, brand \"Eagle Eye Platinum RX Digital IVUS Catheter\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22Eagle%20Eye%20Platinum%20RX%20Digital%20IVUS%20Catheter%22"
+ },
+ {
+  "pass": "pass06",
+  "model": "Refinity ST",
+  "field": "pullback_speed",
+  "value": "15 cm pullback at 0.5 and 1.0 mm/s",
+  "source": "Philips Refinity brochure p.1; https://www.documents.philips.com/assets/20200505/510d3c90d721403eb0dcabb201367aab.pdf",
+  "existing": "Imaging core travel up to 15 cm (telescoping section)",
+  "existing_source": "FDA 510(k) summary K160583 \u2014 K160583 p.5; https://www.accessdata.fda.gov/cdrh_docs/pdf16/K160583.pdf"
+ },
+ {
+  "pass": "pass06",
+  "model": "ROTAPRO",
+  "field": "mechanism",
+  "value": "Rotational burr; recommended 160,000-180,000 rpm (\u22641.75 mm burrs per guide table)",
+  "source": "BSC ROTAPRO Console Guide p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "existing": "Rotational",
+  "existing_source": "FDA product code / device classification name for MCX"
+ },
+ {
+  "pass": "pass12b",
+  "model": "Shockwave C2 Aero Fly",
+  "field": "mechanism",
+  "value": "Intravascular lithotripsy, 2 Hz treatment frequency",
+  "source": "Shockwave C2 Aero Fly US IFU LBL 77418 Rev C / PN 77417 Rev C (IFU) \u2014 IVL Generator settings: Treatment Frequency 2 Hz p.8; https://shockwavemedical.com/wp-content/uploads/2026/10/PN-77417-Rev-C-Shockwave-C2-Aero-Fly-Coronary-IVL-Catheter-IFU-US.pdf",
+  "existing": "Intravascular lithotripsy",
+  "existing_source": "FDA product code / device classification name for QMG"
+ },
+ {
+  "pass": "pass12b",
+  "model": "Shockwave C2 Aero Fly",
+  "field": "fda_submission",
+  "value": "P200039 (S019, approved 2026-02-20)",
+  "source": "openFDA PMA record P200039/S019 (2026-02-20; FDA database) p.record; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?ID=P200039S019",
+  "existing": "P200039",
+  "existing_source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P200039"
+ },
+ {
+  "pass": "pass13",
+  "model": "SELUTION SLR",
+  "field": "manufacturer",
+  "value": "MedAlliance, LLC (Cordis)",
+  "source": "FDA PMA P250041 database record (applicant MedAlliance, LLC) p.record; SELUTION SLR 014 PTCA DEB US IFU 100674291 Rev.5 (IFU; FDA PMA P250041 labeling) p.1; brochure p.4 \"MedAlliance, LLC and M.A. Med Alliance SA are Cordis companies\"; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?ID=P250041",
+  "existing": "Medalliance, LLC",
+  "existing_source": "GUDID (AccessGUDID v3 device lookup API; not yet in openFDA UDI) \u2014 32 device identifiers, brand \"SELUTION SLR\u2122 014 PTCA Drug-Eluting Balloon\"; record-level device_sizes; https://accessgudid.nlm.nih.gov/devices/search?query=%22SELUTION+SLR%E2%84%A2+014+PTCA+Drug-Eluting+Balloon%22"
+ },
+ {
+  "pass": "pass64",
+  "model": "Shockwave C2",
+  "field": "guidewire_compat_in",
+  "value": "0.014 in (0.36 mm)",
+  "source": "Shockwave C2 Coronary IVL Catheter US IFU PN 62185 Rev G / LBL 63927 Rev G (November 2025) \u2014 Device Description guidewire lumen (\"use of a 0.014\u201d (0.36 mm) guidewire\") p.1; Warning 7 p.1; Devices Required But Not Supplied p.6; Jeff Drive upload 2026-12-20, staged copy /workspace/drive-staging-2026-12-21/coronary/PN-62185-Rev-G_Shockwave-C2-IVL-Catheter-IFU-US.pdf",
+  "existing": "0.014 in",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 4 device identifiers, brand \"Shockwave IVL System with the Shockwave C2 Coronary IVL Catheter\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22Shockwave%20IVL%20System%20with%20the%20Shockwave%20C2%20Coronary%20IVL%20Catheter%22"
+ },
+ {
+  "pass": "pass64",
+  "model": "Shockwave C2",
+  "field": "nominal_pressure_atm",
+  "value": "6",
+  "source": "Shockwave C2 Coronary IVL Catheter US IFU PN 62185 Rev G / LBL 63927 Rev G (November 2025) \u2014 Balloon Compliance Chart note ** \"6 atm is nominal balloon pressure and post-treatment pressure\" p.6; Jeff Drive upload 2026-12-20, staged copy /workspace/drive-staging-2026-12-21/coronary/PN-62185-Rev-G_Shockwave-C2-IVL-Catheter-IFU-US.pdf",
+  "existing": "6 atm",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 4 device identifiers, brand \"Shockwave IVL System with the Shockwave C2 Coronary IVL Catheter\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22Shockwave%20IVL%20System%20with%20the%20Shockwave%20C2%20Coronary%20IVL%20Catheter%22"
+ },
+ {
+  "pass": "pass28-override",
+  "model": "Orsiro Mission",
+  "field": "diameters_mm",
+  "value": "2.25, 2.5, 2.75, 3.0, 3.5, 4.0, 4.5, 5.0 mm",
+  "source": "FDA PMA P170030/S058 (approved 2026-06-11: \"addition of 4.5 and 5.0 mm diameter stents to the Orsiro Mission product matrix\"); https://api.fda.gov/device/pma.json?search=pma_number:P170030+AND+supplement_number:S058 + GUDID brand \"Orsiro Mission\" 66 DIs In Commercial Distribution (453925\u2013453978; 473694\u2013473707 published 2026-06-30); https://api.fda.gov/device/udi.json?search=brand_name:%22Orsiro+Mission%22",
+  "existing": "2.25, 2.5, 2.75, 3.0, 3.5, 4.0 mm",
+  "existing_source": "Orsiro Mission US brochure 463589 Rev B (Ordering Information) p.6; https://us.orsiro.com/sites/default/files/2024-04/Orsiro_Mission_US_Brochure_463589_Rev_B_EN_Sep_2022_DV_0%20%281%29.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass28-override",
+  "model": "Orsiro Mission",
+  "field": "lengths_mm",
+  "value": "9, 13, 15, 18, 22, 26, 30, 35, 40 mm (35/40 mm not in 2.25, 4.5, 5.0 mm)",
+  "source": "GUDID brand \"Orsiro Mission\" 66 DIs In Commercial Distribution (453925\u2013453978; 473694\u2013473707 published 2026-06-30); https://api.fda.gov/device/udi.json?search=brand_name:%22Orsiro+Mission%22 size matrix + Teleflex US IRC Orsiro Mission page, Technical Data / US ordering table; https://irc.teleflex.com/orsiro-mission/",
+  "existing": "9, 13, 15, 18, 22, 26, 30, 35, 40 mm (35/40 mm not in 2.25 mm)",
+  "existing_source": "Orsiro Mission US brochure 463589 Rev B (Ordering Information) p.6; https://us.orsiro.com/sites/default/files/2024-04/Orsiro_Mission_US_Brochure_463589_Rev_B_EN_Sep_2022_DV_0%20%281%29.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass28-override",
+  "model": "Orsiro Mission",
+  "field": "strut_thickness_um",
+  "value": "60 (2.25\u20133.0 mm); 80 (3.5\u20134.0 mm); 89 (4.5\u20135.0 mm)",
+  "source": "Teleflex US IRC Orsiro Mission page, Technical Data / US ordering table; https://irc.teleflex.com/orsiro-mission/",
+  "existing": "60 (2.25\u20133.0 mm); 80 (3.5\u20134.0 mm)",
+  "existing_source": "Orsiro Mission US brochure 463589 Rev B (Technical data) p.6; https://us.orsiro.com/sites/default/files/2024-04/Orsiro_Mission_US_Brochure_463589_Rev_B_EN_Sep_2022_DV_0%20%281%29.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass28-override",
+  "model": "Orsiro Mission",
+  "field": "nominal_pressure_atm",
+  "value": "10 atm (2.25\u20134.0 mm); 11 atm (4.5\u20135.0 mm)",
+  "source": "Teleflex US IRC Orsiro Mission page, Technical Data / US ordering table; https://irc.teleflex.com/orsiro-mission/",
+  "existing": "10 atm",
+  "existing_source": "Orsiro Mission US brochure 463589 Rev B (Technical data) p.6; https://us.orsiro.com/sites/default/files/2024-04/Orsiro_Mission_US_Brochure_463589_Rev_B_EN_Sep_2022_DV_0%20%281%29.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass28-override",
+  "model": "Orsiro Mission",
+  "field": "guide_compat",
+  "value": "5 F (min ID 0.056 in): 2.25\u20134.0 mm; 6 F (min ID 0.070 in): 4.5\u20135.0 mm",
+  "source": "Teleflex US IRC Orsiro Mission page, Technical Data / US ordering table; https://irc.teleflex.com/orsiro-mission/",
+  "existing": "5 F (min ID 0.056 in)",
+  "existing_source": "Orsiro Mission US brochure 463589 Rev B (Technical data) p.6; https://us.orsiro.com/sites/default/files/2024-04/Orsiro_Mission_US_Brochure_463589_Rev_B_EN_Sep_2022_DV_0%20%281%29.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass28-override",
+  "model": "Orsiro Mission",
+  "field": "fda_submission",
+  "value": "P170030 (S058 2026-06: 4.5/5.0 mm; S055 2025-08: also sold as \"Synsiro Pro\")",
+  "source": "FDA PMA P170030/S058 (approved 2026-06-11: \"addition of 4.5 and 5.0 mm diameter stents to the Orsiro Mission product matrix\"); https://api.fda.gov/device/pma.json?search=pma_number:P170030+AND+supplement_number:S058 | FDA PMA P170030/S055 (approved 2025-08-19: \"additional trade name, Synsiro Pro, for the approved PMA device\"); https://api.fda.gov/device/pma.json?search=pma_number:P170030+AND+supplement_number:S055",
+  "existing": "P170030",
+  "existing_source": "FDA PMA DB: P170030 S036/S046 \"Orsiro Mission\"; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P170030",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass28-override",
+  "model": "Integrity",
+  "field": "fda_submission",
+  "value": "P030009 \u2014 DISCONTINUED: PMA withdrawn 2026-04-02; all 78 GUDID DIs Not in Commercial Distribution",
+  "source": "FDA PMA database P030009 (withdrawn 2026-04-02); https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030009 | GUDID 78 \"Integrity\" DIs Not in Commercial Distribution (ended 2024-05-20 / 2026-04-01); sources/pass27/docs/udi_integrity_openfda_20261017.json",
+  "existing": "P030009",
+  "existing_source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030009",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass28-override",
+  "model": "MULTI-LINK 8",
+  "field": "fda_submission",
+  "value": "P020047 \u2014 DISCONTINUED: all 6 GUDID DIs Not in Commercial Distribution since 2018-07-21 (PMA not withdrawn)",
+  "source": "GUDID 6 \"MULTI-LINK 8\" DIs Not in Commercial Distribution, end date 2018-07-21 (sources/pass27/docs/udi_ml8_openfda_20261017.json); openFDA PMA P020047 latest supplement S076 2023-06-14, no withdrawal record; https://api.fda.gov/device/pma.json?search=pma_number:P020047",
+  "existing": "P020047",
+  "existing_source": "FDA PMA DB: P020047 \"MULTI-LINK 8 and MULTI-LINK 8 LL\"; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020047",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass30-override",
+  "model": "ELCA Coronary Laser Atherectomy",
+  "field": "guide_compat",
+  "value": "7 Fr (1.4 mm, 114-009); 8 Fr (1.7 mm, 117-016); 8 Fr (2.0 mm, 120-009); 0.9 mm X-80 (110-004): not listed in IFU D002011088.B",
+  "source": "Philips ELCA Coronary Laser Atherectomy Catheter US IFU D002011088.B (2025-12) p.5 Table 1.1 \"Guide catheter (Fr)\" (RX 114-009/117-016/120-009; 0.9 mm / X-80 not covered); https://www.documents.philips.com/assets/Instruction%20for%20Use/20260914/06cb4ebfd4d74f0ca22cb4c500df9e31.pdf",
+  "existing": "6 Fr (0.9 mm X-80); 6/7 Fr (1.4 mm); 7 Fr (1.7 mm); 8 Fr (2.0 mm)",
+  "existing_source": "Philips ELCA brochure D2023060101A (APR 2024) ordering table p.1; https://www.documents.philips.com/assets/20240524/ba78a0af20114aeebae3b17a008d71cc.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass30-override",
+  "model": "ELCA Coronary Laser Atherectomy",
+  "field": "catalog_numbers",
+  "value": "110-004; 114-009; 117-016; 120-009",
+  "source": "GUDID (openFDA UDI, pulled 2026-10-17) \u2014 8 DIs In Commercial Distribution across catalogs 110-004, 114-009, 117-016, 120-009; other catalogs (110-001/-002/-003, 117-205, 120-008) Not in Commercial Distribution since 2019-02-06 / 2023-09-11 (sources/pass29/docs/udi_elca_openfda_20261017.json); https://api.fda.gov/device/udi.json?search=brand_name:ELCA",
+  "existing": "110-001; 110-002; 110-003; 110-004; 114-009; 117-016; 117-205; 120-008; 120-009",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 27 device identifiers, brand \"ELCA\u2122\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22ELCA%22",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass30-override",
+  "model": "ELCA Coronary Laser Atherectomy",
+  "field": "n_skus",
+  "value": "8",
+  "source": "GUDID (openFDA UDI, pulled 2026-10-17) \u2014 8 DIs In Commercial Distribution across catalogs 110-004, 114-009, 117-016, 120-009; other catalogs (110-001/-002/-003, 117-205, 120-008) Not in Commercial Distribution since 2019-02-06 / 2023-09-11 (sources/pass29/docs/udi_elca_openfda_20261017.json); https://api.fda.gov/device/udi.json?search=brand_name:ELCA",
+  "existing": "27",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 27 device identifiers, brand \"ELCA\u2122\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22ELCA%22",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass30-override",
+  "model": "ELCA Coronary Laser Atherectomy",
+  "field": "diameters_mm",
+  "value": "0.9, 1.4, 1.7, 2.0 mm",
+  "source": "GUDID (openFDA UDI, pulled 2026-10-17) \u2014 8 DIs In Commercial Distribution across catalogs 110-004, 114-009, 117-016, 120-009; other catalogs (110-001/-002/-003, 117-205, 120-008) Not in Commercial Distribution since 2019-02-06 / 2023-09-11 (sources/pass29/docs/udi_elca_openfda_20261017.json); https://api.fda.gov/device/udi.json?search=brand_name:ELCA + Philips ELCA US IFUs P020691-A (25AUG21, OTW/RX) and P020690-A (18AUG21, 0.9 mm X-80) p.2 Tables 1.1\u20131.2 \"Sheath Compatibility (Fr)\" (copies sources/pass29/docs/elca_otw_rx_us_P020691_A.pdf, sources/pass29/docs/elca_x80_p020690-a.pdf)",
+  "existing": "0.9, 1.4, 1.7, 2.0 mm",
+  "existing_source": "Philips ELCA brochure D2023060101A (APR 2024) ordering table (catheter size mm) p.3; https://www.documents.philips.com/assets/20240524/ba78a0af20114aeebae3b17a008d71cc.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass30-override",
+  "model": "ELCA Coronary Laser Atherectomy",
+  "field": "sheath_compat_fr",
+  "value": "4 Fr (0.9 mm X-80 RX, 110-004); 5 Fr (1.4 mm, 114-009); 6 Fr (1.7 mm, 117-016); 7 Fr (2.0 mm, 120-009)",
+  "source": "Philips ELCA US IFUs P020691-A (25AUG21, OTW/RX) and P020690-A (18AUG21, 0.9 mm X-80) p.2 Tables 1.1\u20131.2 \"Sheath Compatibility (Fr)\" (copies sources/pass29/docs/elca_otw_rx_us_P020691_A.pdf, sources/pass29/docs/elca_x80_p020690-a.pdf)",
+  "existing": "4 Fr (0.9 mm: 110-001 OTW, 110-003 RX, X-80 110-002 OTW / 110-004 RX); 5 Fr (1.4 mm, 114-009); 6 Fr (1.7 mm 117-016; 1.7 mm E 117-205); 7 Fr (2.0 mm, 120-009) \u2014 120-008 not in US IFU",
+  "existing_source": "Philips/Spectranetics US IFU 'ELCA OTW/RX IFU Booklet, US' P020691-A (25AUG21) p.2 Tables 1.1-1.2 'Sheath Compatibility (Fr)'; https://images.philips.com/is/content/PhilipsConsumer/Spectranetics%20Migration/IFU%20Library%20NEW/P020691_A_Master%20Layout-2.pdf + US IFU 'ELCA 0.9 mm/X-80 IFU Booklet, US' P020690-A (18AUG21) p.2 Tables 1.1-1.2; https://www.philips.com/c-dam/b2bhc/us/landing-pages/spectranetics/p020690-a-master-layout.pdf (both linked from Philips US IFU library https://www.usa.philips.com/healthcare/support/ifu-library)",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass30-override",
+  "model": "OptiCross HD",
+  "field": "fda_submission",
+  "value": "K213593, K230453, K260816",
+  "source": "FDA 510(k) database: K213593 | K230453 (SE 2023-05-18, OptiCross HD / 6 HD; https://api.fda.gov/device/510k.json?search=k_number:K230453) | K260816 (SE 2026-04-08, OptiCross / 6 / HD / 6 HD incl. Bagless; summary pp.1\u20133 https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260816.pdf)",
+  "existing": "K213593",
+  "existing_source": "FDA 510(k) K213593 \"OptiCross HD\"; https://www.accessdata.fda.gov/cdrh_docs/pdf21/K213593.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass34-override",
+  "model": "Resolute Onyx",
+  "field": "rbp_atm",
+  "value": "18 atm (2.0\u20134.0 mm); 16 atm (4.5\u20135.0 mm RX)",
+  "source": "Medtronic Resolute Onyx US IFU M055193T001 Rev AF (2024-07-24) Table 1 p.5 (\"Rated burst pressure: 2.0-4.0 mm = 18 ATM, RX only: 4.5-5.0 mm = 16 ATM\"); https://www.medtronic.com/content/dam/emanuals/cardio/M055193T001DOC1-AF_view.pdf | FDA SSED P160043/S058 Table 1 p.4 (\"RBP (2.0 - 4.0 mm): 18 atm; (4.5-5.0 mm): 16 atm\"); https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160043S058B.pdf",
+  "existing": "18 atm (2.25\u20134.0 mm); 16 atm (4.5\u20135.0 mm RX)",
+  "existing_source": "FDA SSED P160043 \u2014 P160043 p.3; https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160043B.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass35-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "catalog_numbers",
+  "value": "2001-2010; 2001-2015; 2001-2510; 2001-2515; 2001-2520; 2001-3010; 2001-3015; 2001-3020; 2001-3510; 2001-3515; 2001-3520; 2027-2010; 2027-2015; 2027-2020; 2027-2510; 2027-2515; 2027-2520; 2027-3010; 2027-3015; 2027-3020; 2027-3510; 2027-3520; 2034-2010; 2034-2015; 2034-2510; 2034-2515; 2034-3010; 2034-3015; 2034-3510; 2034-3515; 2200-2006; 2200-2006-B; 2200-2010; 2200-2010-B; 2200-2015; 2200-2015-B; 2200-2020; 2200-2020-B; 2200-2506; 2200-2506-B; 2200-2510; 2200-2510-B; 2200-2515; 2200-2515-B; 2200-2520; 2200-2520-B; 2200-3006; 2200-3006-B; 2200-3010; 2200-3010-B; 2200-3015; 2200-3015-B; 2200-3020; 2200-3020-B; 2200-3506; 2200-3506-B; 2200-3510; 2200-3510-B; 2200-3515; 2200-3515-B; 2200-3520; 2200-3520-B",
+  "source": "GUDID (openFDA UDI pulled 2026-10-18, sources/pass33/docs/udi_angiosculpt_openfda_20261018*.json): catalogs 2001-2020 and 2027-3515 Not in Commercial Distribution \u2014 dropped (3 DIs); remaining coronary RX DIs in distribution; https://api.fda.gov/device/udi.json?search=brand_name:AngioSculpt",
+  "existing": "2200-2006-B; 2200-2010-B; 2200-2015-B; 2200-2020-B; 2200-2506-B; 2200-2510-B; 2200-2515-B; 2200-2520-B; 2200-3006-B; 2200-3010-B; 2200-3015-B; 2200-3020-B; 2200-3506-B; 2200-3510-B; 2200-3515-B; 2200-3520-B",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 16 device identifiers, brand \"AngioSculpt Evo RX PTCA scoring balloon catheter with hydrophilic coating\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22AngioSculpt%20Evo%20RX%20PTCA%20scoring%20balloon%20catheter%20with%20hydrophilic%20coating%22",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass35-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "n_skus",
+  "value": "100",
+  "source": "GUDID (openFDA UDI pulled 2026-10-18, sources/pass33/docs/udi_angiosculpt_openfda_20261018*.json): catalogs 2001-2020 and 2027-3515 Not in Commercial Distribution \u2014 dropped (3 DIs); remaining coronary RX DIs in distribution; https://api.fda.gov/device/udi.json?search=brand_name:AngioSculpt",
+  "existing": "16",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 16 device identifiers, brand \"AngioSculpt Evo RX PTCA scoring balloon catheter with hydrophilic coating\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22AngioSculpt%20Evo%20RX%20PTCA%20scoring%20balloon%20catheter%20with%20hydrophilic%20coating%22",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass35-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "balloon_type",
+  "value": "RX PTCA scoring balloon (nitinol scoring element)",
+  "source": "Philips US brochure \"AngioSculpt Evo \u2014 RX PTCA Scoring Balloon Catheter\" D2021070901B (SEPT2024) p.1 (title; nitinol scoring element wraps the balloon) + GUDID brand \"AngioSculpt Evo RX PTCA scoring balloon catheter\"; https://www.documents.philips.com/assets/20240524/0352192fb87845c98226b17a00a782df.pdf",
+  "existing": "Scoring",
+  "existing_source": "Brand name / GUDID brand \"AngioSculpt PTCA RX Scoring Balloon Catheter\"",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass36-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "shaft_length_cm",
+  "value": "139 (catheter length, all Evo models 2200-xxxx-B)",
+  "source": "Philips US brochure \"AngioSculpt Evo \u2014 RX PTCA Scoring Balloon Catheter\" D2021070901B (SEPT2024), ordering-information table (PDF p.4; cited by Jeff as p.1) \u2014 exact-model (Evo) brochure supersedes the older-sibling AngioSculpt RX IFU (137 cm); https://www.documents.philips.com/assets/20240524/0352192fb87845c98226b17a00a782df.pdf",
+  "existing": "137 (catheter length, models 2200-xxxx)",
+  "existing_source": "Philips AngioSculpt RX PTCA brochure D023230-06 (09/2018) p.6 (ordering information); https://philipsproductcontent.blob.core.windows.net/assets/20180716/213f015bc05f45f991f3a91f015d9e78.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass38-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "catalog_numbers",
+  "value": "2200-2006-B; 2200-2010-B; 2200-2015-B; 2200-2020-B; 2200-2506-B; 2200-2510-B; 2200-2515-B; 2200-2520-B; 2200-3006-B; 2200-3010-B; 2200-3015-B; 2200-3020-B; 2200-3506-B; 2200-3510-B; 2200-3515-B; 2200-3520-B",
+  "source": "GUDID exact brand \"AngioSculpt Evo RX PTCA scoring balloon catheter with hydrophilic coating\" (Philips IGT, P050018): 16 DIs 2200-xxxx-B, all In Commercial Distribution (fam.py ^AngioSculpt Evo RX\u2026); matches brochure D2021070901B p.4 ordering table; https://api.fda.gov/device/udi.json?search=brand_name:%22AngioSculpt+Evo%22",
+  "existing": "2001-2010; 2001-2015; 2001-2510; 2001-2515; 2001-2520; 2001-3010; 2001-3015; 2001-3020; 2001-3510; 2001-3515; 2001-3520; 2027-2010; 2027-2015; 2027-2020; 2027-2510; 2027-2515; 2027-2520; 2027-3010; 2027-3015; 2027-3020; 2027-3510; 2027-3520; 2034-2010; 2034-2015; 2034-2510; 2034-2515; 2034-3010; 2034-3015; 2034-3510; 2034-3515; 2200-2006; 2200-2006-B; 2200-2010; 2200-2010-B; 2200-2015; 2200-2015-B; 2200-2020; 2200-2020-B; 2200-2506; 2200-2506-B; 2200-2510; 2200-2510-B; 2200-2515; 2200-2515-B; 2200-2520; 2200-2520-B; 2200-3006; 2200-3006-B; 2200-3010; 2200-3010-B; 2200-3015; 2200-3015-B; 2200-3020; 2200-3020-B; 2200-3506; 2200-3506-B; 2200-3510; 2200-3510-B; 2200-3515; 2200-3515-B; 2200-3520; 2200-3520-B",
+  "existing_source": "GUDID (openFDA UDI pulled 2026-10-18, sources/pass33/docs/udi_angiosculpt_openfda_20261018*.json): catalogs 2001-2020 and 2027-3515 Not in Commercial Distribution \u2014 dropped (3 DIs); remaining coronary RX DIs in distribution; https://api.fda.gov/device/udi.json?search=brand_name:AngioSculpt",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass38-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "n_skus",
+  "value": "16",
+  "source": "GUDID exact brand \"AngioSculpt Evo RX PTCA scoring balloon catheter with hydrophilic coating\" (Philips IGT, P050018): 16 DIs 2200-xxxx-B, all In Commercial Distribution (fam.py ^AngioSculpt Evo RX\u2026); matches brochure D2021070901B p.4 ordering table; https://api.fda.gov/device/udi.json?search=brand_name:%22AngioSculpt+Evo%22",
+  "existing": "100",
+  "existing_source": "GUDID (openFDA UDI pulled 2026-10-18, sources/pass33/docs/udi_angiosculpt_openfda_20261018*.json): catalogs 2001-2020 and 2027-3515 Not in Commercial Distribution \u2014 dropped (3 DIs); remaining coronary RX DIs in distribution; https://api.fda.gov/device/udi.json?search=brand_name:AngioSculpt",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass38-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "diameters_mm",
+  "value": "2, 2.5, 3, 3.5 mm",
+  "source": "GUDID exact brand \"AngioSculpt Evo RX PTCA scoring balloon catheter with hydrophilic coating\" (Philips IGT, P050018): 16 DIs 2200-xxxx-B, all In Commercial Distribution (fam.py ^AngioSculpt Evo RX\u2026); matches brochure D2021070901B p.4 ordering table; https://api.fda.gov/device/udi.json?search=brand_name:%22AngioSculpt+Evo%22",
+  "existing": "2, 2.5, 3, 3.5 mm",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 16 device identifiers, brand \"AngioSculpt Evo RX PTCA scoring balloon catheter with hydrophilic coating\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22AngioSculpt%20Evo%20RX%20PTCA%20scoring%20balloon%20catheter%20with%20hydrophilic%20coating%22",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass38-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "lengths_mm",
+  "value": "6, 10, 15, 20 mm",
+  "source": "GUDID exact brand \"AngioSculpt Evo RX PTCA scoring balloon catheter with hydrophilic coating\" (Philips IGT, P050018): 16 DIs 2200-xxxx-B, all In Commercial Distribution (fam.py ^AngioSculpt Evo RX\u2026); matches brochure D2021070901B p.4 ordering table; https://api.fda.gov/device/udi.json?search=brand_name:%22AngioSculpt+Evo%22",
+  "existing": "6, 10, 15, 20 mm",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 16 device identifiers, brand \"AngioSculpt Evo RX PTCA scoring balloon catheter with hydrophilic coating\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22AngioSculpt%20Evo%20RX%20PTCA%20scoring%20balloon%20catheter%20with%20hydrophilic%20coating%22",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass38-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "rbp_atm",
+  "value": "16 atm (all sizes, 2.0\u20133.5 mm)",
+  "source": "Philips US brochure \"AngioSculpt Evo \u2014 RX PTCA Scoring Balloon Catheter\" D2021070901B (SEPT2024), compliance chart p.4 (NP/RBP markers; read at 300 dpi in pass 37, sources/pass37/docs/AngioSculpt_Evo_brochure_p4_compliance_chart_300dpi.png); https://www.documents.philips.com/assets/20240524/0352192fb87845c98226b17a00a782df.pdf \u2014 exact-model brochure beats older-sibling AngioSculpt RX source (Jeff pass-36 rule)",
+  "existing": "20 (2.0\u20132.5 mm); 18 (3.0 mm); 16 (3.5 mm)",
+  "existing_source": "Philips AngioSculpt RX PTCA brochure D023230-06 (09/2018) p.2 (compliance chart); https://philipsproductcontent.blob.core.windows.net/assets/20180716/213f015bc05f45f991f3a91f015d9e78.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass38-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "nominal_pressure_atm",
+  "value": "8 atm (2.0\u20133.0 mm); 10 atm (3.5 mm)",
+  "source": "Philips US brochure \"AngioSculpt Evo \u2014 RX PTCA Scoring Balloon Catheter\" D2021070901B (SEPT2024), compliance chart p.4 (NP/RBP markers; read at 300 dpi in pass 37, sources/pass37/docs/AngioSculpt_Evo_brochure_p4_compliance_chart_300dpi.png); https://www.documents.philips.com/assets/20240524/0352192fb87845c98226b17a00a782df.pdf \u2014 exact-model brochure beats older-sibling AngioSculpt RX source (Jeff pass-36 rule)",
+  "existing": "8",
+  "existing_source": "Philips AngioSculpt RX PTCA brochure D023230-06 (09/2018) p.2 (compliance chart); https://philipsproductcontent.blob.core.windows.net/assets/20180716/213f015bc05f45f991f3a91f015d9e78.pdf",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass40-override",
+  "model": "NC Euphora",
+  "field": "fda_submission",
+  "value": "K141090, K261428 (2026-08-14: proximal-shaft material change)",
+  "source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K141090 | FDA 510(k) K261428 \"NC Euphora Rapid Exchange Balloon Dilatation Catheter\" (Medtronic Ireland, Traditional, SE 2026-08-14; predicate NC Euphora K141090; PTFE-based non-hydrophilic proximal-shaft material change) p.1 letter; https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261428.pdf (copy sources/pass39/docs/K261428.pdf); Jeff-approved pass 40",
+  "existing": "K141090",
+  "existing_source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K141090",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass42-override",
+  "model": "AngioSculpt RX PTCA",
+  "field": "tip_profile_in",
+  "value": "0.0172 (lesion entry; bench mean, n=5; size not stated). Note: read from a bench-test chart in Philips brochure D062202-00 p.3, not from IFU labeling",
+  "source": "Philips US brochure \"AngioSculpt Evo \u2014 PTCA scoring balloon catheter\" D062202-00 (01/2023; \"Caution: Federal law restricts\u2026\", Philips San Diego USA) p.3 \"Lesion entry profile comparison\" chart: AngioSculpt Evo 0.0172 in (bench, n=5; protocol D045801-00 Marketing Claims Testing-2019; balloon size not stated); https://www.documents.philips.com/assets/20230525/fa96f70a511d4c46b103b00d00ec34f7.pdf (copy sources/pass41/docs/philips_angiosculpt_evo_20230525.pdf; chart crop docs/AngioSculpt_Evo_D062202-00_p3_lesion_entry_chart_220dpi.png) | Jeff decision 2026-10-19 (pass 42): keep value, add bench-chart note",
+  "existing": "0.0172 (lesion entry; bench mean, n=5; size not stated)",
+  "existing_source": "Philips US brochure \"AngioSculpt Evo \u2014 PTCA scoring balloon catheter\" D062202-00 (01/2023; \"Caution: Federal law restricts\u2026\", Philips San Diego USA) p.3 \"Lesion entry profile comparison\" chart: AngioSculpt Evo 0.0172 in (bench, n=5; protocol D045801-00 Marketing Claims Testing-2019; balloon size not stated); https://www.documents.philips.com/assets/20230525/fa96f70a511d4c46b103b00d00ec34f7.pdf (copy sources/pass41/docs/philips_angiosculpt_evo_20230525.pdf; chart crop docs/AngioSculpt_Evo_D062202-00_p3_lesion_entry_chart_220dpi.png)",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass62-override",
+  "model": "Euphora",
+  "field": "fda_submission",
+  "value": "K143480, K261759 (2026-07-27: proximal-shaft material change)",
+  "source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K143480 | FDA 510(k) K261759 \"Euphora Rapid Exchange (RX) Balloon Dilatation Catheter\" (Medtronic Ireland, Special, SE 2026-07-27; predicate Euphora K143480; PTFE-based non-hydrophilic proximal-shaft material change, same model) p.1 letter, summary p.2\u20133; https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261759.pdf (copy sources/pass61/docs/K261759.pdf); Jeff-approved 2026-12-07 (pass 62)",
+  "existing": "K143480",
+  "existing_source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K143480",
+  "resolution": "Jeff-approved override"
+ },
+ {
+  "pass": "pass63b-override",
+  "model": "ROTAPRO",
+  "field": "guidewire_compat_in",
+  "value": "ROTAWIRE Drive Floppy; ROTAWIRE Drive Extra Support",
+  "source": "BSC US ROTAPRO Rotational Atherectomy System page, Product specifications > Guidewires section (\"Designed for use with ROTAPRO Rotational Atherectomy System, the ROTAWIRE Drive Guidewires provide two types of support...\") and ROTAWIRE DRIVE tab \"Two different wire profiles\" (ROTAWIRE Drive Floppy; ROTAWIRE Drive Extra Support); Ordering information > ROTAWIRE Drive Guidewire table (H749 3946200 5 ROTAWIRE Drive Floppy Guide Wire; H749 3946300 5 ROTAWIRE Drive Extra Support Guide Wire) p.web; https://www.bostonscientific.com/us/en/healthcare-professionals/products/atherectomy-systems/rotapro-rotational-atherectomy-system/fp00000337.html (saved copy sources/pass13/docs/rotapro-bsc-us-page.html). Dimensions not included: same page labels them inconsistently (text \"0.009 in body with 0.014 in Spring Tip Diameter\" vs ordering table \"Spring Tip Diameter 0.009 inch / Maximum Diameter 0.014 inch\"). Jeff confirmed 2026-12-16",
+  "resolution": "Superseded: GUDID device_sizes typed \"Guidewire Diameter\" actually hold burr diameters (mm, converted to in by build_master.py); replaced by OEM US ROTAPRO page wire names. Jeff confirmed 2026-12-16",
+  "existing": "0.049, 0.059, 0.069, 0.079, 0.085, 0.089, 0.094, 0.098 in",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 20 device identifiers, brand \"ROTAPRO\u2122\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22ROTAPRO%22"
+ },
+ {
+  "pass": "pass65-override",
+  "model": "Resolute Integrity",
+  "field": "fda_submission",
+  "value": "P110013 \u2014 DISCONTINUED: all 96 GUDID DIs Not in Commercial Distribution since 2026-04-13",
+  "source": "GUDID 96 \"Resolute Integrity\u2122\" DIs (raw/udi/Integrity.json) all Not in Commercial Distribution, commercial_distribution_end_date 2026-04-13; https://api.fda.gov/device/udi.json?search=brand_name%3A%22Resolute%20Integrity%22. Labeled per STANDING_DECISIONS 2026-10-17 (pass 28): rows kept, marked DISCONTINUED in fda_submission (Integrity, MULTI-LINK 8). Jeff t84u 2026-12-21: \"Oh then ya if not for sale then ensure it's labeled or follows rules of others I. The classification\". PMA P110013 withdrawal status not checked.",
+  "resolution": "Jeff t84u 2026-12-21: label Resolute Integrity as discontinued, following the convention used for other discontinued rows",
+  "existing": "P110013",
+  "existing_source": "FDA premarket database via GUDID premarket_submissions; https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P110013"
+ },
+ {
+  "pass": "pass63-blank-nonUS",
+  "model": "ROTAPRO",
+  "field": "crossing_profile_in",
+  "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+  "existing": "Burr OD 0.049 (1.25 mm) / 0.059 (1.50) / 0.069 (1.75) / 0.079 (2.00) / 0.085 (2.15) / 0.089 (2.25) / 0.094 (2.38) / 0.098 in (2.50 mm)",
+  "existing_source": "BSC ROTAPRO Console Guide \u2014 Burr & Catheter Sizing table (Burr Diameter Inches) p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "resolution": "blanked: only source is non-US"
+ },
+ {
+  "pass": "pass63-blank-nonUS",
+  "model": "ROTAPRO",
+  "field": "tip_profile_in",
+  "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+  "existing": "Burr diameter 0.049\u20130.098 in (1.25\u20132.50 mm; size-dependent)",
+  "existing_source": "BSC ROTAPRO Console Guide \u2014 Burr & Catheter Sizing table p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "resolution": "blanked: only source is non-US"
+ },
+ {
+  "pass": "pass63-blank-nonUS",
+  "model": "ROTAPRO",
+  "field": "guide_compat",
+  "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+  "existing": "Min guide ID: 1.25/1.50 mm 0.060/0.063 in (6F); 1.75 0.073 (7F); 2.00/2.15 0.083/0.089 (8F); 2.25/2.38 0.093/0.098 (9F); 2.50 0.102 in (10F)",
+  "existing_source": "BSC ROTAPRO Console Guide p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "resolution": "blanked: only source is non-US"
+ },
+ {
+  "pass": "pass63-blank-nonUS",
+  "model": "ROTAPRO",
+  "field": "pulses_or_runs",
+  "reason": "Blanked in pass 63: previous value came only from BSC ROTAPRO Console Guide IC-566001-AB p.11 (non-US: \"for use or distribution outside the US, France, and Japan only\", p.13); no US exact-model source found in the source library (ROTAPRO search: FDA K220962 only, no burr-inch / guide-ID / rpm values) or in saved BSC US ROTAPRO page (sources/pass13/docs/rotapro-bsc-us-page.html)",
+  "existing": "Recommended burr speed 160000\u2013180000 RPM (1.25\u20132.00 mm); 140000\u2013160000 RPM (\u22652.15 mm)",
+  "existing_source": "BSC ROTAPRO Console Guide \u2014 Burr & Catheter Sizing / Recommended Burr Speed p.11; https://www.bostonscientific.com/content/dam/bostonscientific/Interventional%20Cardiology/portfolio-group/Plaque-Modification/Rotablator/ROTAPRO_Console_Guide_LR.pdf",
+  "resolution": "blanked: only source is non-US"
+ },
+ {
+  "pass": "pass64b-blank-nonUS",
+  "model": "Shockwave C2",
+  "field": "sheath_compat_fr",
+  "reason": "Cleared in pass 64b: GUDID device_sizes type \"Introducer Sheath Compatibility\" = 6 Fr is the guiding-catheter compatibility for this guide-delivered catheter (Shockwave C2 US IFU PN 62185 Rev G p.1: \"compatible with a 6F guiding catheter and extensions\"; Warning 7 \"inserted through a 6F guiding catheter at least 0.068 in (1.72 mm) ID\"), shown in guide_compat; same treatment as Shockwave C2+/C2 Aero/C2 Aero Fly (sheath_compat_fr = N/A, pass 62)",
+  "existing": "6 Fr",
+  "existing_source": "GUDID (FDA AccessGUDID via openFDA UDI) \u2014 4 device identifiers, brand \"Shockwave IVL System with the Shockwave C2 Coronary IVL Catheter\"; record-level device_sizes; https://api.fda.gov/device/udi.json?search=brand_name%3A%22Shockwave%20IVL%20System%20with%20the%20Shockwave%20C2%20Coronary%20IVL%20Catheter%22",
+  "resolution": "cleared: see reason"
+ }
+]

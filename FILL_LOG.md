@@ -580,3 +580,9 @@ Rows 80 → 82. Fill 94.9% (953/1004) → 94.7% (983/1038), N/A excluded. Detail
 ## Pass 65 — Resolute Integrity labeled DISCONTINUED (Jeff t84u 2026-12-21) — feature branch pass65-resolute-integrity-status + /preview/ only
 Convention (STANDING_DECISIONS 2026-10-17 pass 28): discontinued rows kept, marked DISCONTINUED in fda_submission (Integrity BMS, MULTI-LINK 8 BMS).
 Resolute Integrity fda_submission: "P110013" → "P110013 — DISCONTINUED: all 96 GUDID DIs Not in Commercial Distribution since 2026-04-13" (sources/pass65/override.csv; old value logged in conflicts_passes.json). Fill unchanged 94.7% (983/1038; 82 rows).
+
+## Pass 66 — verification of Jeff's Pass 65 research notes (Wed 2026-12-23) — feature branch pass66-verified-notes + /preview/ only
+RAYWATT FASTER OCT / Chouette: FDA 510(k) summary K260445 now posted; filled 6 blanks from it (french_sizes 1.7–2.6 Fr; length_cm 144 cm insertable; guidewire_compat_in 0.014 in; sheath_compat_fr 6 Fr guide catheter; modality OCT (swept-source); physiology_indices No FFR measurement function). n_skus (no count stated) and pullback_speed (not stated) remain blank.
+Resolute Integrity fda_submission: "P110013 — DISCONTINUED: all 96 GUDID DIs Not in Commercial Distribution since 2026-04-13" → "P110013 — DISCONTINUED: PMA withdrawn 2026-05-14; all 96 GUDID DIs Not in Commercial Distribution since 2026-04-13" (FDA PMA database Withdrawal Date 05/14/2026; Integrity BMS format). Old value logged in conflicts_passes.json.
+Not filled: OptiCross non-HD (K213593/K263759 silent; L10_BC10213 is OUS), ROTAPRO (IC-566001-AB non-US; no US Advancer IFU found), Dragonfly OpStar pullback, MINAMO blue/viola tip load, CrossFAST CFM60 dims.
+Counts: filled 6, updated 1, rows 82. Fill 94.7% (983/1038) → 95.3% (989/1038), N/A excluded. Blanks 55 → 49. Backups: *.pre-pass66.*. Details: sources/pass66/.
